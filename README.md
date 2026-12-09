@@ -9,13 +9,13 @@ A Claude skill from Inspired Effect, LLC for interface design that doesn't look 
 **Claude Code (from this repo):**
 
 ```bash
-npx skills add https://github.com/OWNER/inspired-design-skill
+npx skills add https://github.com/djohnsonkc/inspired-design-skill
 ```
 
 or copy the folder yourself:
 
 ```bash
-git clone https://github.com/OWNER/inspired-design-skill /tmp/inspired-design-skill
+git clone https://github.com/djohnsonkc/inspired-design-skill /tmp/inspired-design-skill
 cp -r /tmp/inspired-design-skill/skills/inspired-design ~/.claude/skills/
 ```
 

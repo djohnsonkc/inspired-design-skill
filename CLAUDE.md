@@ -26,6 +26,7 @@ README.md                    Public landing page. Keep it short.
 ## Rules for changing the skill
 
 - **Runtime files only inside `skills/inspired-design/`.** Agents may read every file in a skill folder, so anything placed there becomes context. Notes, research, changelogs and assessments go outside it.
+- **No product-specific examples inside `skills/`.** Anything there is treated as authority.
 - **Keep `SKILL.md` small.** Put detail in a reference file, and route to it from `SKILL.md`.
 - **Keep `docs/CLAUDE-INSTRUCTIONS.md` in step.** When the skill's process or rules change, update the paste-in version to match.
 - **Keep the name.** The skill is `inspired-design` (frontmatter `name`, folder name, and "use the inspired-design skill" in templates). The repo is `inspired-design-skill`.

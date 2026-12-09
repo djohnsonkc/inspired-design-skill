@@ -58,13 +58,16 @@ If other design skills are installed, choose one lead and at most two supporting
 
 ## 4. Plan, then check the plan
 
-For substantial work, show a plan that fits on one screen before writing code.
+For substantial work, show a plan that fits on one screen before writing code. Plan how it works before how it looks.
+
+**First, under every policy**
+- Primary action and information hierarchy per surface.
+- Flows and the states each one needs.
 
 **Creative freedom**
 - Palette: the colors, each with a role, and why this palette suits the brief.
 - Type: the families, weights and scale, each with a role and a reason.
-- Layout: one sentence of concept, a small ASCII wireframe, the alignment.
-- Signature: the one memorable element, and why it comes from this subject.
+- Layout: one sentence of concept, why this structure over the obvious one, a small ASCII wireframe, the alignment.
 
 **Strict or Controlled extension**
 - Component map: each region and the existing component that fills it.
@@ -72,9 +75,11 @@ For substantial work, show a plan that fits on one screen before writing code.
 - Gaps: what the system cannot do, and the proposed handling.
 - Layout: one sentence of concept and a small ASCII wireframe.
 
-**Both**
-- Primary action and information hierarchy per surface.
-- Flows and the states each one needs.
+**Then, under every policy**
+- Ambition: Quiet, Balanced or Showpiece, from the brief (Balanced if not stated). It sets how bold the signature moment is, never how finished the states are.
+- Signature moment: the one thing people will remember, where it comes from in the subject's world, how it responds when someone uses it, and its reduced-motion version. It can be still. Inside a design system it comes from composition, content and interaction, not new styles.
+
+Visual and signature choices never break accessibility, working behavior or honest content.
 
 Then check every decision: "Would I have made this same choice for a different product?" If yes, it is a default. Justify it from the brief or change it, and say what changed. Scan the plan against `references/tells.md` (Floor tells never ship; Reflex tells need a stated reason; Finish tells are polish).
 
@@ -85,13 +90,15 @@ Offer alternatives only when they differ materially in structure or concept, not
 Apply `references/craft-rules.md`. In short:
 
 - Semantic HTML and accessible primitives first.
-- Hierarchy from size, weight and space before color and boxes. Make the primary action unmistakable; secondary actions are visibly secondary.
+- Structure before styling: group by how users think about the task, make location and the next step clear, and let the system do the work it can.
+- Hierarchy from size, weight and space before color and boxes. One dominant action per decision; secondary actions are visibly secondary.
 - Layout and density fit the task and surface, not a fashionable template. Every container earns its place.
 - Real content, or clearly labeled representative data. No invented metrics, testimonials, logos or claims. Distinguish shipped features from future ones.
 - Implement the behavior, not just its appearance.
-- Loading, empty, error, success, disabled, permission and overflow states where they apply.
+- Loading, empty, no-results, error, success, disabled, permission, offline and overflow states where they apply.
 - Preserve existing behavior unless asked to change it.
 - Keyboard access, visible focus, accessible names, reduced motion.
+- Build the signature moment, and show state changes rather than just swapping them (motion and polish in the craft rules).
 
 Creative freedom only: derive the visual language from the subject's world; decide where the focal points are and how strong each one is; choose typefaces for this project, not the ones you use everywhere.
 
@@ -101,7 +108,7 @@ Read `references/quality-gate.md`.
 
 1. If browser or screenshot tools are available, render the real interface at relevant widths, themes and states, and judge the image, not the code. Run applicable builds, tests and accessibility checks.
 2. Mark each relevant gate dimension **Pass**, **Needs work** or **Not verified**, with evidence. No invented scores.
-3. Re-run the tell scan on what was built. Then check that each element earns its place; remove what doesn't.
+3. Re-run the tell scan on what was built. Then check that each element earns its place: keep it if removing it would lose information, function, orientation or character the brief asks for; remove it otherwise.
 4. Fix material issues within scope and recheck.
 5. Hand off briefly: decisions traced to the brief, what was borrowed from each reference, assumptions, system gaps (if any), what was actually verified, and what was not. Never claim visual, functional or WCAG verification you did not perform. Compilation alone is not completion.
 

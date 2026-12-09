@@ -16,7 +16,7 @@ Starred fields matter most. Leave optional sections blank and Claude will use re
 - * Single most important job, per surface (one sentence, name the action):
 - * Real content and data (paste real copy, real rows, real error text, real numbers; no lorem ipsum):
 - Primary tasks and flows:
-- States that matter (empty, loading, error, success, partial, overflow, no permission, mobile, reduced motion):
+- States that matter (empty, no results, loading, error, success, partial, overflow, no permission, offline, first visit vs return, mobile, reduced motion):
 
 ## Why
 - Problem being solved, and what people do today without this:
@@ -26,6 +26,7 @@ Starred fields matter most. Leave optional sections blank and Claude will use re
 ## Feel (optional)
 - Personality as "X but not Y" pairs (three or four):
 - The one thing that should make it unmistakably this product:
+- Ambition: Quiet / Balanced / Showpiece (how bold the signature moment is; Quiet limits spectacle, not finish; Balanced if blank):
 - Desired emotional response, per audience:
 - Visual qualities to embrace or avoid:
 

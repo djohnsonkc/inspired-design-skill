@@ -10,7 +10,7 @@ None of the Reflex patterns is categorically forbidden. Where the brief explicit
 
 ## Floor (never ships)
 
-- Text contrast below 4.5:1, or large text and UI boundaries below 3:1.
+- Text contrast below 4.5:1, or large text and UI boundaries below 3:1. Small bold text is not large text.
 - No visible keyboard focus, or outlines removed with no replacement.
 - Clickable `div` or `span` instead of a button or link; informational elements that look like buttons.
 - Inputs or icon-only buttons without an accessible name.
@@ -19,8 +19,12 @@ None of the Reflex patterns is categorically forbidden. Where the brief explicit
 - Invented facts presented as real: testimonials, customer logos, usage statistics, ratings.
 - Future features presented as available.
 - A form that shows success without doing anything.
+- Links or buttons that go nowhere (Web: `href="#"` placeholders).
+- An action with no feedback while it runs or when it fails.
+- The same action styled two different ways.
 - Only the happy path: no empty, loading, error or overflow state for a data view or flow.
 - Overlays with no clear exit, or that trap focus permanently.
+- An overlay that blocks the page but is not a real dialog: focus must move in, stay in, close with Escape and return to where it was. An overlay that does not block the page never traps focus.
 - Long strings, missing values or very large numbers that break the layout.
 
 ## Reflex (justify or change)
@@ -32,6 +36,7 @@ None of the Reflex patterns is categorically forbidden. Where the brief explicit
 - Newspaper pastiche: hairline rules, zero radius, dense columns, with no editorial reason.
 - Glass and blur on everything; dark mode with neon glows.
 - Tinted near-black standing in for a considered dark color.
+- Flat by default: no signature moment and nothing that moves to explain a change, when the ambition is Balanced or Showpiece. Generic minimalism is a default too.
 
 ### Structure
 - Everything chopped into identical rounded cards; cards inside cards.
@@ -77,5 +82,5 @@ None of the Reflex patterns is categorically forbidden. Where the brief explicit
 - Hover, active and focus states no more visible than the rest state.
 - Uniform spacing everywhere, instead of tight within groups and looser between them.
 - Placeholder data that could belong to any company.
-- A border, label or decoration that encodes no information.
+- A border, label or decoration that adds neither information nor character the brief asks for.
 - Icon sets mixed in weight or style.

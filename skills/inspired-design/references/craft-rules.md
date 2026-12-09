@@ -9,8 +9,19 @@ This file has three layers:
 
 ## Universal principles
 
+### Structure and effort
+- Group content and actions the way users think about the task, most important first. Reveal advanced options when they are needed, not all at once.
+- Show options and current values rather than asking people to remember them. Make behavior discoverable and predictable; let people act directly on things where that is clearer than a form.
+- Make it clear where people are, where they can go and how to get back: active states, consistent labels, global navigation distinct from local. Keep their place, filters and input when they leave and return.
+- Let the system carry the work it can: sensible defaults, remembered input, fewer choices at each step, targets that are large and close to where attention already is, familiar conventions unless breaking one pays for itself.
+- Make frequent tasks the fastest. Where work repeats, add shortcuts and bulk actions for experts without hiding the path for newcomers.
+- Order content for how it will be scanned: down the headings of long text, along the rows of a table, toward one point in a sparse layout, mirrored for right-to-left languages. These are tendencies, not fixed eye paths.
+- Prevent errors before reporting them. Scale safeguards to the consequence: undo for what can be reversed, confirmation for what cannot, and destructive actions kept apart from routine ones.
+- Ask: what is the interface making people do that the system could do?
+
 ### Hierarchy
-- Make the primary action unmistakable; secondary actions are visibly secondary. Reserve strong emphasis for the most important information or action.
+- Give each decision one dominant action; secondary and tertiary actions step down visibly. Independent tasks on one screen may each have their own. Place each action beside what it affects, and style the same action the same way everywhere.
+- Reserve strong emphasis for the most important information or action. People should see the purpose, the key information and the next step without reading everything.
 - Squint test: blur your eyes at the screenshot; the most important thing should still stand out.
 - Make hierarchy with size, weight and space first. Color, borders and boxes come last.
 - Borders, dividers, labels and numbering must carry information. If removing one loses nothing, remove it.
@@ -18,7 +29,8 @@ This file has three layers:
 ### Layout and spacing
 - Let content determine layout; do not force every section into the same grid.
 - One consistent spacing scale, varied on purpose: tight inside a group, clearly more between groups.
-- Align to few edges. Every new alignment line adds noise.
+- Align to few edges. Every new alignment line adds noise. Sections share content widths and edges unless a break is deliberate.
+- At narrow widths, recompose the layout rather than shrinking the wide one.
 - Density follows the surface: spacious for reading and persuading, compact for tools used repeatedly.
 
 ### Type
@@ -43,21 +55,20 @@ This file has three layers:
 
 ### States
 - Interactive elements: default, focus, active, disabled, loading.
-- Data views and flows: empty, loading, error, success, partial, overflow, no permission.
-- Empty states say what to do next, with the action right there.
+- Data views and flows: empty, no results, loading, error, success, partial, overflow, no permission, offline, interrupted.
+- Empty states say what to do next, with the action right there. A first visit may need different help from a return visit.
 - Keep submit enabled until the request starts; then show progress.
-- Destructive actions get confirmation or an undo window.
 
 ### Copy
 - Use the brief's real content. Clearly label representative data as such.
 - Headings communicate the idea; supporting copy adds information rather than repeating it.
-- Name things the way users would, not the way the system stores them.
+- Name things the way users would, not the way the system stores them. Explain unfamiliar terms where they appear.
 - Buttons say exactly what happens ("Save draft"); confirmations reuse the verb ("Draft saved").
 - Errors say what happened and how to fix it. No apologies, no vagueness.
 - Second person, active voice, plain verbs, consistent terminology, no filler.
 
 ### Accessibility and robustness
-- Contrast 4.5:1 for text, 3:1 for large text and UI boundaries.
+- Contrast 4.5:1 for text, 3:1 for large text and UI boundaries. Large means at least 24px, or about 18.7px bold; small bold text is not large. Measure text on tints and in hover and selected states too.
 - Everything keyboard operable, visible focus, logical order.
 - Real buttons and links, headings in order, labels on inputs, alt text on meaningful images.
 - Responsive at the widths the surface actually supports; no sideways scroll.
@@ -87,6 +98,16 @@ This file has three layers:
 - **Tinted neutrals.** Tinting greys slightly toward the main hue is an optional way to make neutrals feel part of the palette. Pure greys are better when color accuracy matters, such as for photography, product imagery or data, or when the system already defines its neutrals.
 - **Grouping with spacing, boundaries or surfaces.** Spacing alone groups well when groups are few and clearly separated, and it keeps a layout light. Lines and borders work better when space is tight, in dense tables and lists, or when items must align across a long row. A filled surface works when a group is one object people act on, or must stand apart from a busy background. Choose whichever makes the groups easiest to tell apart.
 - **Unprompted motion.** Judge it by purpose (does it show orientation, relationships or state, or set a mood the brief asks for?), by distraction (does it pull attention from the task or the reading?) and by accessibility (does it meet the motion requirements above?). There is no fixed count.
+
+### Motion and polish
+
+- **Motion that explains change.** Animate what changed: something entering, leaving, reordering or changing state, or a control causing a result elsewhere. It shows people what happened. Skip it for actions repeated many times a minute, where it only slows people down.
+- **One orchestrated entrance per view.** A single staged entrance can set the tone; a second competes with it and delays the content.
+- **Pending and result.** Async actions show that they started and how they ended. Delay the pending indicator briefly so fast responses do not flash it.
+- **Skeletons.** A placeholder shaped like the final layout suits longer waits where the layout is known, and should hand over to the content without a jump. For short waits, show nothing.
+- **Spatial continuity.** Open panels, menus and details from the element that triggered them, and close them back to it, so people keep their place.
+- **Timing with roles.** Name durations by role (feedback, transition, entrance) and reuse them. Under a system, use its motion tokens.
+- **Reduced motion keeps the meaning.** Replace movement with a crossfade or an instant change; keep the feedback itself.
 
 ### Code
 

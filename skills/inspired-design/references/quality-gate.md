@@ -1,21 +1,26 @@
 # Quality gate
 
-Mark each relevant dimension **Pass**, **Needs work** or **Not verified**, with evidence (what you rendered, ran or read). Do not invent numerical scores. Do not claim WCAG conformance from automated checks alone.
+Mark each relevant dimension **Pass**, **Needs work** or **Not verified**, with evidence (what you rendered, ran or read), and say briefly why any dimension does not apply. Do not invent numerical scores. Do not claim WCAG conformance from automated checks alone.
+
+Check in this order: foundation, then identity, then polish. A strong result in a later group never excuses a failure in an earlier one.
 
 | Dimension | Pass means |
 |---|---|
-| Purpose | The primary task and action are apparent on each surface; content supports the decision being made. |
+| **Foundation** | |
+| Purpose | The purpose, key information and next step are apparent at a glance on each surface, without reading everything; content supports the decision being made. |
 | Hierarchy | Type, spacing, contrast, alignment and density communicate importance; the squint test works. |
-| Composition | Layout fits the content; every container and decoration earns its place. |
-| Distinctiveness | No unjustified Reflex tells (`tells.md`); the signature idea from the brief is visible. Also look for patterns this skill itself tends to repeat across projects. |
-| System fidelity | Approved components, semantic tokens and conventions are reused; gaps are reported, not papered over. |
-| Affordance | Interactive and informational elements are distinguishable; nothing informational looks clickable. |
-| Workflow | Navigation, actions, feedback, recovery and all relevant states work. |
+| Composition | Layout fits the content; sections share widths and edges unless a break is deliberate; every container and decoration earns its place through information, function or character. |
+| Affordance | Interactive and informational elements are distinguishable; nothing informational looks clickable; the same action looks the same everywhere. |
+| Workflow | People can tell where they are and get back; actions, feedback, recovery and all relevant states work; the interface does not make people do work the system could do. |
 | Accessibility | Keyboard, focus visibility and order, names and labels, contrast, zoom and reflow, target size, auto-moving content; WCAG 2.2 AA unless the project says otherwise. Reduced motion honored as strongly recommended practice (AAA). |
-| Responsiveness | Relevant widths, overflow, touch targets and supported themes inspected. |
+| Responsiveness | Relevant widths, overflow, touch targets and supported themes inspected; narrow layouts recomposed, not shrunk. |
 | Content | Real or clearly labeled content; no invented claims; current vs future features distinguished; consistent terms. |
-| Craft | Consistent alignment, iconography, copy and motion; Finish tells addressed where cheap. |
 | Engineering | Existing behavior preserved; relevant build and tests run; no unnecessary dependencies. |
+| **Identity** | |
+| System fidelity | Approved components, semantic tokens and conventions are reused; gaps are reported, not papered over. |
+| Distinctiveness | No unjustified Reflex tells (`tells.md`); the signature moment is present at the brief's ambition, comes from the subject and works with reduced motion. Also look for patterns this skill itself tends to repeat across projects. |
+| **Polish** | |
+| Craft | Consistent alignment, iconography, copy and motion; state changes shown, not just swapped; Finish tells addressed where cheap. |
 
 Priority when fixing: blockers (broken task or accessibility), then major usability, then polish. In Audit mode, report rather than edit. In other modes, fix within scope, then recheck.
 
@@ -46,6 +51,9 @@ Use these when a dimension needs a closer look, or for an audit. They come in th
 - Long text truncates, clamps or wraps on purpose.
 - Empty, loading and error states render real UI.
 - Works with short, average and very long content.
+
+**Layout**
+- At every width, sections share content widths and edges unless a break is deliberate.
 
 **Motion**
 - Auto-moving content that lasts more than 5 seconds can be paused, stopped or hidden, unless the movement is essential (SC 2.2.2, Level A).

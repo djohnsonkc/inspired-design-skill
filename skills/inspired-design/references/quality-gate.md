@@ -11,7 +11,7 @@ Mark each relevant dimension **Pass**, **Needs work** or **Not verified**, with 
 | System fidelity | Approved components, semantic tokens and conventions are reused; gaps are reported, not papered over. |
 | Affordance | Interactive and informational elements are distinguishable; nothing informational looks clickable. |
 | Workflow | Navigation, actions, feedback, recovery and all relevant states work. |
-| Accessibility | Keyboard, focus visibility and order, names and labels, contrast, zoom and reflow, reduced motion; WCAG 2.2 AA unless the project says otherwise. |
+| Accessibility | Keyboard, focus visibility and order, names and labels, contrast, zoom and reflow, target size, auto-moving content; WCAG 2.2 AA unless the project says otherwise. Reduced motion honored as strongly recommended practice (AAA). |
 | Responsiveness | Relevant widths, overflow, touch targets and supported themes inspected. |
 | Content | Real or clearly labeled content; no invented claims; current vs future features distinguished; consistent terms. |
 | Craft | Consistent alignment, iconography, copy and motion; Finish tells addressed where cheap. |
@@ -48,7 +48,8 @@ Use these when a dimension needs a closer look, or for an audit. They come in th
 - Works with short, average and very long content.
 
 **Motion**
-- Reduced motion respected; animations interruptible.
+- Auto-moving content that lasts more than 5 seconds can be paused, stopped or hidden, unless the movement is essential (SC 2.2.2, Level A).
+- Reduced-motion preference respected (strongly recommended; SC 2.3.3 is Level AAA). Animations interruptible.
 
 **Navigation and state**
 - Destructive actions confirmed or undoable.

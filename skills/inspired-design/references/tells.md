@@ -15,7 +15,7 @@ None of the Reflex patterns is categorically forbidden. Where the brief explicit
 - Clickable `div` or `span` instead of a button or link; informational elements that look like buttons.
 - Inputs or icon-only buttons without an accessible name.
 - Layout that breaks or scrolls sideways at narrow widths or 200% zoom (unless the brief rules out small screens).
-- Motion that ignores `prefers-reduced-motion`.
+- Auto-moving content that lasts more than 5 seconds with no way to pause, stop or hide it, unless the movement is essential.
 - Invented facts presented as real: testimonials, customer logos, usage statistics, ratings.
 - Future features presented as available.
 - A form that shows success without doing anything.

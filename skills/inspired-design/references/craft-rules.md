@@ -42,7 +42,8 @@ This file has three layers:
 - Motion answering a user action (open, expand, confirm, reorder, drag) is welcome: about 150 to 250ms, ease-out.
 - Unprompted motion: at most one orchestrated moment per page.
 - Keep motion interruptible.
-- Honor the user's reduced-motion preference. Autoplay longer than 5 seconds needs a pause control.
+- Requirement (WCAG 2.2 SC 2.2.2 Pause, Stop, Hide, Level A): content that moves, blinks or scrolls, starts automatically, lasts more than 5 seconds and is shown alongside other content needs a way to pause, stop or hide it, unless the movement is essential.
+- Strongly recommended, not an AA requirement (WCAG 2.2 SC 2.3.3 Animation from Interactions is Level AAA): honor the user's reduced-motion preference, and let people turn off motion triggered by their interactions unless it is essential. Motion that can trigger vestibular problems should be avoidable.
 
 ### States
 - Interactive elements: default, focus, active, disabled, loading.
@@ -75,7 +76,8 @@ This file has three layers:
 - Web: the reduced-motion preference is `prefers-reduced-motion`.
 - Web: skip link on full pages.
 - Web: ARIA only where native semantics fall short.
-- Web: targets at least 24 by 24 CSS px; aim for 44 on touch.
+- Web, requirement (WCAG 2.2 SC 2.5.8 Target Size (Minimum), Level AA): pointer targets are at least 24 by 24 CSS px, except when undersized targets are spaced so that a 24 CSS px circle centered on each does not overlap another target or another undersized target's circle; an equivalent control on the same page meets the size; the target is inline in a sentence or its size is constrained by the line height of the surrounding text; the size is set by the user agent and not changed by the author; or a particular presentation is essential or legally required.
+- Web: aim for 44 by 44 CSS px on touch (WCAG 2.2 SC 2.5.5 Target Size (Enhanced), Level AAA).
 - Web: reflow at 200% zoom.
 
 ## Implementation techniques

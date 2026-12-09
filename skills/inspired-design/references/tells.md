@@ -1,8 +1,8 @@
 # Tells
 
-Patterns that mark a design as generated. Sorted by tier.
+Defaults that appear regardless of subject. Any of them can be right when the brief gives a reason. Sorted by tier.
 
-- **Floor**: never ships. Fix it.
+- **Floor**: failures, not defaults. Never ships. Fix it.
 - **Reflex**: a default. Allowed only with a one-line reason tied to the brief. "It looks modern" is not a reason.
 - **Finish**: polish. Fix what you can; never blocks a ship.
 

@@ -7,7 +7,7 @@ Mark each relevant dimension **Pass**, **Needs work** or **Not verified**, with 
 | Purpose | The primary task and action are apparent on each surface; content supports the decision being made. |
 | Hierarchy | Type, spacing, contrast, alignment and density communicate importance; the squint test works. |
 | Composition | Layout fits the content; every container and decoration earns its place. |
-| Distinctiveness | No unjustified Reflex tells (`tells.md`); the signature idea from the brief is visible. |
+| Distinctiveness | No unjustified Reflex tells (`tells.md`); the signature idea from the brief is visible. Also look for patterns this skill itself tends to repeat across projects. |
 | System fidelity | Approved components, semantic tokens and conventions are reused; gaps are reported, not papered over. |
 | Affordance | Interactive and informational elements are distinguishable; nothing informational looks clickable. |
 | Workflow | Navigation, actions, feedback, recovery and all relevant states work. |

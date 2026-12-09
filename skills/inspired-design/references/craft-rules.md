@@ -48,7 +48,7 @@ Apply under every policy. Under Strict or Controlled extension, the system's tok
 - Use the brief's real content. Clearly label representative data as such.
 - Headings communicate the idea; supporting copy adds information rather than repeating it.
 - Name things the way users would, not the way the system stores them.
-- Buttons say exactly what happens ("Save walkthrough"); confirmations reuse the verb ("Walkthrough saved").
+- Buttons say exactly what happens ("Save draft"); confirmations reuse the verb ("Draft saved").
 - Errors say what happened and how to fix it. No apologies, no vagueness.
 - Second person, active voice, plain verbs, consistent terminology, no filler.
 
@@ -59,6 +59,6 @@ Apply under every policy. Under Strict or Controlled extension, the system's tok
 - Targets at least 24 by 24 CSS px; aim for 44 on touch.
 - Responsive at the widths the surface actually supports; no sideways scroll; reflow at 200% zoom.
 - Images have width and height; no layout shift on load.
-- Truncating flex children get `min-w-0`; long strings and large numbers do not break layout.
-- Dates and numbers through `Intl`, not hardcoded formats.
+- Truncating flex children get `min-width: 0`; long strings and large numbers do not break layout.
+- Format dates and numbers for the user's locale, not with hardcoded formats.
 - No new dependencies without a reason and, under Strict, without approval.

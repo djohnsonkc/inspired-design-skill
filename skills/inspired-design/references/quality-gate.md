@@ -33,7 +33,7 @@ Use these when a dimension needs a closer look, or for an audit. Condensed from 
 **Focus**
 - Visible focus on everything interactive, using `:focus-visible`.
 - Sticky headers, footers and overlays never cover the focused element.
-- Focus moves into opened dialogs or guidance and returns to its origin on close.
+- Focus moves into opened dialogs and menus and returns to its origin on close.
 
 **Forms**
 - Correct `type`, `inputmode`, `autocomplete` and `name`.
@@ -56,7 +56,7 @@ Use these when a dimension needs a closer look, or for an audit. Condensed from 
 
 **Performance**
 - Images sized; below-the-fold images lazy-load.
-- Lists over about 50 items virtualized.
+- Very long lists stay responsive.
 - Critical fonts preloaded with `font-display: swap`.
 
 ## Report format
@@ -64,7 +64,7 @@ Use these when a dimension needs a closer look, or for an audit. Condensed from 
 ```
 Quality gate
 - Purpose: Pass. Primary action visible above the fold at 360, 768, 1280 (screenshots).
-- Accessibility: Needs work. Dismiss button lacks a name (Callout.tsx:42). Keyboard pass done; screen reader not tested.
+- Accessibility: Needs work. Icon button lacks a name (search button in the site header). Keyboard pass done; screen reader not tested.
 - Responsiveness: Not verified. No browser tool available in this session.
 ...
 Verified: [what was actually rendered, run or tested]

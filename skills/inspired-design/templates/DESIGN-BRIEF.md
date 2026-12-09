@@ -33,7 +33,7 @@ Starred fields matter most. Leave optional sections blank and Claude will use re
 - Mode: Create / Extend / Refine / Audit
 - Deliverable: critique / concept / clickable prototype / production implementation
 - Options: one direction, or N options that differ in structure
-- Technical constraints (stack, performance budget, browser support, breakpoints, panel size):
+- Technical constraints (stack, performance budget, browser support, breakpoints):
 - Visual character and density, per surface:
 - What must remain unchanged:
 
@@ -58,7 +58,7 @@ For each reference:
 ## Acceptance criteria (optional, strongly recommended)
 Per surface, write criteria someone could check:
 - "A first-time visitor can ___ within ___."
-- "An author can ___ without ___."
+- "A returning user can ___ without ___."
 - Required flows and states:
 - Accessibility and responsive targets:
 - Verification expectations (rendered screenshots, tests, keyboard pass, screen reader spot check):

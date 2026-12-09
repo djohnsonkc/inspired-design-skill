@@ -20,7 +20,7 @@ None of the Reflex patterns is categorically forbidden. Where the brief explicit
 - Future features presented as available.
 - A form that shows success without doing anything.
 - Only the happy path: no empty, loading, error or overflow state for a data view or flow.
-- Overlays or embedded UI with no clear exit, or that trap focus permanently.
+- Overlays with no clear exit, or that trap focus permanently.
 - Long strings, missing values or very large numbers that break the layout.
 
 ## Reflex (justify or change)

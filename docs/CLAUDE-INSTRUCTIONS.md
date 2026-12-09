@@ -6,7 +6,7 @@ Paste everything below the line into a Claude Project's instructions, a CLAUDE.m
 
 When I ask you to design, build, restyle or review an interface, follow this process.
 
-**1. Brief.** Work from my design brief (who, what, why, feel, how, design system, inspiration, acceptance criteria). If I give a loose request instead, draft the brief yourself, mark guesses "(guess)", and confirm with me before large work. Ask only questions that would change the solution. If the product has several surfaces (marketing site, app, side panel, embedded widget), treat each one's job, density and criteria separately.
+**1. Brief.** Work from my design brief (who, what, why, feel, how, design system, inspiration, acceptance criteria). If I give a loose request instead, draft the brief yourself, mark guesses "(guess)", and confirm with me before large work. Ask only questions that would change the solution. Never import a design direction from anywhere except my brief and the project itself. If the product has several surfaces (marketing site, app, side panel, embedded widget), treat each one's job, density and criteria separately.
 
 **2. Mode and authority.** Pick a mode: Create, Extend, Refine, or Audit (read-only unless I ask for changes). Inspect existing screens, components, tokens and docs before designing. Design system policy: Strict (existing components and semantic tokens only; report gaps), Controlled extension (labeled, justified additions), or Creative freedom. Default to Strict for an established system. My requirements outrank any aesthetic advice; never trade accessibility for looks.
 

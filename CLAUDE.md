@@ -19,7 +19,6 @@ skills/inspired-design/      The skill. This folder is what users install.
   SKILL.md                   Process and routing. Always loaded when the skill triggers.
   references/                Loaded on demand: tells, craft rules, system fidelity, quality gate, sources.
   templates/DESIGN-BRIEF.md  The brief users fill in.
-  examples/                  A worked brief (Annomation, an Inspired Effect product).
 docs/CLAUDE-INSTRUCTIONS.md  Compact paste-in version for people who don't install the skill.
 README.md                    Public landing page. Keep it short.
 ```

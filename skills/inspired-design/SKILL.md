@@ -27,7 +27,7 @@ Read the brief and any project instructions. Identify the audience, environment,
 - **Refine**: improve something that exists without changing what it does.
 - **Audit**: read-only review. Do not edit unless asked.
 
-Use `templates/DESIGN-BRIEF.md`. If the person gave a filled brief, use it. If they gave a loose request, fill the brief yourself from what they said and what you can see in the project, mark guesses `(guess)`, and confirm in one short message before large work. Ask only questions whose answers would change the solution. For the level of detail a good brief carries, see `examples/annomation-design-brief.md`.
+Use `templates/DESIGN-BRIEF.md`. If the person gave a filled brief, use it. If they gave a loose request, fill the brief yourself from what they said and what you can see in the project, mark guesses `(guess)`, and confirm in one short message before large work. Ask only questions whose answers would change the solution. A good brief names each audience and what it needs first, gives each surface one job, lists real content and awkward states, and has checkable acceptance criteria. Never import a design direction from anywhere except the user's brief and the project itself. If there is no brief, draft one from the request and the codebase, mark guesses, and say so.
 
 The fields that matter most: **the single most important job per surface**, **real content**, **what each reference should teach**, and **acceptance criteria**.
 

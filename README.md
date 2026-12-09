@@ -25,7 +25,7 @@ cp -r /tmp/inspired-design-skill/skills/inspired-design ~/.claude/skills/
 
 ## Use
 
-Ask for UI work as usual. For better results, fill in [the brief template](skills/inspired-design/templates/DESIGN-BRIEF.md) and paste it in. [Here's a worked example](skills/inspired-design/examples/annomation-design-brief.md).
+Ask for UI work as usual. For better results, fill in [the brief template](skills/inspired-design/templates/DESIGN-BRIEF.md) and paste it in.
 
 ## Credits
 

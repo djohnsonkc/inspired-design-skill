@@ -2,7 +2,7 @@
 
 Use the inspired-design skill.
 
-Starred fields matter most. Leave optional sections blank and Claude will use reasonable defaults and state them. For the level of detail to aim for, see `examples/annomation-design-brief.md`.
+Starred fields matter most. Leave optional sections blank and Claude will use reasonable defaults and state them.
 
 ## Who
 - Readers or users (list each group, and what each one scans for or needs first):

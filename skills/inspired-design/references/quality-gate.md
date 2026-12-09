@@ -21,22 +21,23 @@ Priority when fixing: blockers (broken task or accessibility), then major usabil
 
 ## Detailed checks
 
-Use these when a dimension needs a closer look, or for an audit. On native platforms, check the platform's equivalent of each web-specific item.
+Use these when a dimension needs a closer look, or for an audit. They come in three layers: universal checks, platform conventions and implementation techniques. Items marked "Web:" apply to the web; on native platforms, check the platform's equivalent of each.
+
+### Universal
 
 **Accessibility and semantics**
 - Buttons for actions, links for navigation.
 - Every input and icon-only button has an accessible name; labels are clickable.
-- Headings in order; skip link on full pages; anchored headings not hidden under sticky headers.
+- Headings in order.
 - Meaningful images have alt text; decorative images and icons are hidden from assistive tech.
 - Async updates (toasts, validation) announced politely.
 
 **Focus**
-- Visible focus on everything interactive, using `:focus-visible`.
+- Visible focus on everything interactive.
 - Sticky headers, footers and overlays never cover the focused element.
 - Focus moves into opened dialogs and menus and returns to its origin on close.
 
 **Forms**
-- Correct `type`, `inputmode`, `autocomplete` and `name`.
 - Pasting never blocked.
 - Errors inline, first error focused on submit, each error says how to fix it.
 - Warn before leaving with unsaved changes.
@@ -47,17 +48,27 @@ Use these when a dimension needs a closer look, or for an audit. On native platf
 - Works with short, average and very long content.
 
 **Motion**
-- Reduced motion respected; only `transform` and `opacity` animated; no `transition: all`; animations interruptible.
+- Reduced motion respected; animations interruptible.
 
 **Navigation and state**
-- Filters, tabs, pagination and open panels reflected in the URL where practical.
-- Real anchors so modifier-click and middle-click work.
 - Destructive actions confirmed or undoable.
 
 **Performance**
-- Images sized; below-the-fold images lazy-load.
 - Very long lists stay responsive.
-- Critical fonts preloaded with `font-display: swap`.
+
+### Platform conventions
+
+- Web: skip link on full pages; anchored headings not hidden under sticky headers.
+- Web: focus styles use `:focus-visible`.
+- Web: inputs have the correct `type`, `inputmode`, `autocomplete` and `name`.
+- Web: filters, tabs, pagination and open panels reflected in the URL where practical.
+- Web: real anchors so modifier-click and middle-click work.
+
+### Implementation techniques
+
+- Web: only `transform` and `opacity` animated; no `transition: all`.
+- Web: images sized; below-the-fold images lazy-load.
+- Web: critical fonts preloaded with `font-display: swap`.
 
 ## Report format
 

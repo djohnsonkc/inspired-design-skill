@@ -10,6 +10,8 @@ Guidance for Claude when working in this repository.
 
 The goal is an exceptional interface design skill, not merely an anti-slop filter. It should combine design judgment, creative expression, usability, craft, accessibility and production-quality code, and it must never settle into a recognizable house style of its own.
 
+Inspired Design has a strong point of view about design quality, a broad repertoire of techniques, and no predetermined preference about how the finished product should look.
+
 Test every change by building the same task with and without it and comparing the rendered results before shipping.
 
 ## Layout

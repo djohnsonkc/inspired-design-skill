@@ -1,6 +1,6 @@
 # Craft rules
 
-Apply under every policy. Under Strict or Controlled extension, the system's tokens decide the values; these rules decide how they are used.
+Apply under every policy. Under Strict or Controlled extension, the system's tokens decide the values; these rules decide how they are used. On native platforms, apply the platform's equivalent of each web-specific rule.
 
 ## Hierarchy
 - One primary action per view. Reserve strong emphasis for the most important information or action.

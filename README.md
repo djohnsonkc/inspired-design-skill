@@ -1,0 +1,34 @@
+# inspired-design-skill
+
+A Claude skill from Inspired Effect, LLC for interface design that doesn't look AI-generated. It works from a short brief, follows your design system when you have one, and checks its own work before handing it over.
+
+**Status: experimental.** Being benchmarked now; expect changes.
+
+## Install
+
+**Claude Code (from this repo):**
+
+```bash
+npx skills add https://github.com/OWNER/inspired-design-skill
+```
+
+or copy the folder yourself:
+
+```bash
+git clone https://github.com/OWNER/inspired-design-skill /tmp/inspired-design-skill
+cp -r /tmp/inspired-design-skill/skills/inspired-design ~/.claude/skills/
+```
+
+**Claude app:** download `inspired-design-skill.zip` from the latest release and upload it as a skill, if your organization allows custom skills.
+
+**No install:** paste [`docs/CLAUDE-INSTRUCTIONS.md`](docs/CLAUDE-INSTRUCTIONS.md) into a Claude Project's instructions.
+
+## Use
+
+Ask for UI work as usual. For better results, fill in [the brief template](skills/inspired-design/templates/DESIGN-BRIEF.md) and paste it in. [Here's a worked example](skills/inspired-design/examples/annomation-design-brief.md).
+
+## Credits
+
+Built by Dywayne (Inspired Effect, LLC) with Claude (Anthropic) and ChatGPT (OpenAI). Draws on ideas from public design skills and references listed in [`sources.md`](skills/inspired-design/references/sources.md). No third-party text is copied.
+
+MIT licensed.

@@ -23,11 +23,11 @@ This file has three layers:
 - Density follows the surface: spacious for reading and persuading, compact for tools used repeatedly.
 
 ### Type
-- Body line length about 45 to 75 characters.
+- Convention (practitioner guidance): about 45 to 75 characters per line, for sustained reading only. Headings, labels, captions and data are not held to it.
 - Tight line height for large headings; looser for body. Serif body text needs a little more line height than sans.
 - Two or three weights at most.
 - Tabular numerals for columns and comparisons.
-- Heading case follows the product's existing convention; with none, use sentence case.
+- Convention (practitioner guidance): heading and button case depends on language, brand, audience and platform. The product's existing convention comes first; with none, sentence case is a common starting point.
 - When type is a visual element (headline, big figure), its size, weight and spacing are part of the design.
 
 ### Color
@@ -39,7 +39,8 @@ This file has three layers:
 
 ### Motion
 - Motion should communicate orientation, relationships or state changes.
-- Motion answering a user action (open, expand, confirm, reorder, drag) is welcome: about 150 to 250ms, ease-out.
+- Motion answering a user action (open, expand, confirm, reorder, drag) is welcome.
+- Convention (practitioner guidance): about 150 to 250ms with ease-out, for small UI state transitions only. Larger movements need their own timing.
 - Unprompted motion: at most one orchestrated moment per page.
 - Keep motion interruptible.
 - Requirement (WCAG 2.2 SC 2.2.2 Pause, Stop, Hide, Level A): content that moves, blinks or scrolls, starts automatically, lasts more than 5 seconds and is shown alongside other content needs a way to pause, stop or hide it, unless the movement is essential.

@@ -10,7 +10,7 @@ This file has three layers:
 ## Universal principles
 
 ### Hierarchy
-- One primary action per view. Reserve strong emphasis for the most important information or action.
+- Make the primary action unmistakable; secondary actions are visibly secondary. Reserve strong emphasis for the most important information or action.
 - Squint test: blur your eyes at the screenshot; the most important thing should still stand out.
 - Make hierarchy with size, weight and space first. Color, borders and boxes come last.
 - Borders, dividers, labels and numbering must carry information. If removing one loses nothing, remove it.

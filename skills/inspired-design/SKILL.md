@@ -85,7 +85,7 @@ Offer alternatives only when they differ materially in structure or concept, not
 Apply `references/craft-rules.md`. In short:
 
 - Semantic HTML and accessible primitives first.
-- Hierarchy from size, weight and space before color and boxes. One primary action per view.
+- Hierarchy from size, weight and space before color and boxes. Make the primary action unmistakable; secondary actions are visibly secondary.
 - Layout and density fit the task and surface, not a fashionable template. Every container earns its place.
 - Real content, or clearly labeled representative data. No invented metrics, testimonials, logos or claims. Distinguish shipped features from future ones.
 - Implement the behavior, not just its appearance.
@@ -101,7 +101,7 @@ Read `references/quality-gate.md`.
 
 1. If browser or screenshot tools are available, render the real interface at relevant widths, themes and states, and judge the image, not the code. Run applicable builds, tests and accessibility checks.
 2. Mark each relevant gate dimension **Pass**, **Needs work** or **Not verified**, with evidence. No invented scores.
-3. Re-run the tell scan on what was built. Then remove one thing that is not earning its place.
+3. Re-run the tell scan on what was built. Then check that each element earns its place; remove what doesn't.
 4. Fix material issues within scope and recheck.
 5. Hand off briefly: decisions traced to the brief, what was borrowed from each reference, assumptions, system gaps (if any), what was actually verified, and what was not. Never claim visual, functional or WCAG verification you did not perform. Compilation alone is not completion.
 

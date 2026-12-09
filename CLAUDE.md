@@ -17,9 +17,10 @@ Development and benchmarking happen in a separate private lab repo (`inspired-de
 ```
 skills/inspired-design/      The skill. This folder is what users install.
   SKILL.md                   Process and routing. Always loaded when the skill triggers.
-  references/                Loaded on demand: tells, craft rules, system fidelity, quality gate, sources.
+  references/                Loaded on demand: tells, craft rules, system fidelity, quality gate.
   templates/DESIGN-BRIEF.md  The brief users fill in.
 docs/CLAUDE-INSTRUCTIONS.md  Compact paste-in version for people who don't install the skill.
+docs/SOURCES.md              Attribution and further reading. Kept outside the skill so it is never loaded.
 README.md                    Public landing page. Keep it short.
 ```
 
@@ -32,7 +33,7 @@ README.md                    Public landing page. Keep it short.
 - **Keep the name.** The skill is `inspired-design` (frontmatter `name`, folder name, and "use the inspired-design skill" in templates). The repo is `inspired-design-skill`.
 - **Give a reason for every addition.** A new rule needs a plausible way of changing Claude's output. A rule that is merely true doesn't qualify.
 - **Avoid fixed visual recipes.** Don't add example palettes, fonts or layouts that the model could copy as a house style. Teach decisions instead, with contrasting examples where needed.
-- **Write sources in your own words.** Paraphrase anything from other skills, articles or books, and name them in `references/sources.md`.
+- **Write sources in your own words.** Paraphrase anything from other skills, articles or books, and name them in `docs/SOURCES.md`. Never name a source, site, product, company or person inside `skills/`.
 - **House style for all text:** plain language, sentence case headings, no em dashes.
 
 ## Checking a change

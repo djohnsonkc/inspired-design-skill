@@ -27,11 +27,11 @@ None of the Reflex patterns is categorically forbidden. Where the brief explicit
 
 ### Whole look
 - Purple or indigo to blue gradient on white; gradient text; glowing blobs behind the hero.
-- Warm cream background (near #F4F1EA), high-contrast serif headline, terracotta or clay accent (near #D97757).
+- Warm cream background, high-contrast serif headline, terracotta or clay accent.
 - Near-black background with one acid-green or vermilion accent.
 - Newspaper pastiche: hairline rules, zero radius, dense columns, with no editorial reason.
 - Glass and blur on everything; dark mode with neon glows.
-- Tinted near-black (#0B0B0B, #111) standing in for a considered dark color.
+- Tinted near-black standing in for a considered dark color.
 
 ### Structure
 - Everything chopped into identical rounded cards; cards inside cards.

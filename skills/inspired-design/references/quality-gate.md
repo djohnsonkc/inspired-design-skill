@@ -21,7 +21,7 @@ Priority when fixing: blockers (broken task or accessibility), then major usabil
 
 ## Detailed checks
 
-Use these when a dimension needs a closer look, or for an audit. Condensed from Vercel's Web Interface Guidelines and common accessibility practice. On native platforms, check the platform's equivalent of each web-specific item.
+Use these when a dimension needs a closer look, or for an audit. On native platforms, check the platform's equivalent of each web-specific item.
 
 **Accessibility and semantics**
 - Buttons for actions, links for navigation.

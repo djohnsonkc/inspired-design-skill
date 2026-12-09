@@ -29,6 +29,6 @@ Ask for UI work as usual. For better results, fill in [the brief template](skill
 
 ## Credits
 
-Built by Dywayne (Inspired Effect, LLC) with Claude (Anthropic) and ChatGPT (OpenAI). Draws on ideas from public design skills and references listed in [`sources.md`](skills/inspired-design/references/sources.md). No third-party text is copied.
+Built by Dywayne (Inspired Effect, LLC) with Claude (Anthropic) and ChatGPT (OpenAI). Draws on ideas from public design skills and references listed in [`SOURCES.md`](docs/SOURCES.md). No third-party text is copied.
 
 MIT licensed.

@@ -36,7 +36,7 @@ None of the Reflex patterns is categorically forbidden. Where the brief explicit
 - Newspaper pastiche: hairline rules, zero radius, dense columns, with no editorial reason.
 - Glass and blur on everything; dark mode with neon glows.
 - Tinted near-black standing in for a considered dark color.
-- Flat by default: no signature moment and nothing that moves to explain a change, when the ambition is Balanced or Showpiece. Generic minimalism is a default too.
+- Flat by default: no signature moment, or one too small to notice at the stated ambition, and nothing that moves to explain a change, when the ambition is Balanced or Showpiece. Generic minimalism is a default too.
 
 ### Structure
 - Everything chopped into identical rounded cards; cards inside cards.

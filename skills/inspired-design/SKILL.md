@@ -76,7 +76,10 @@ For substantial work, show a plan that fits on one screen before writing code. P
 - Layout: one sentence of concept and a small ASCII wireframe.
 
 **Then, under every policy**
-- Ambition: Quiet, Balanced or Showpiece, from the brief (Balanced if not stated). It sets how bold the signature moment is, never how finished the states are.
+- Ambition: Quiet, Balanced or Showpiece, from the brief (Balanced if not stated). It sets how bold the signature moment is, never how finished the states are. Ambition is not only motion; visual richness and fine detail count.
+  - Quiet: finish lives in states, typography and detail. The signature moment may be still, or a small response to use.
+  - Balanced: one signature moment people clearly notice, through motion, interaction or visual material, plus designed transitions for the main state changes.
+  - Showpiece: the signature moment is the centerpiece, such as an orchestrated entrance, a scroll-driven or interactive sequence, or rich visual material (illustration, expressive type, depth, texture) where the brief supports it. The foundation and reduced motion still apply.
 - Signature moment: the one thing people will remember, where it comes from in the subject's world, how it responds when someone uses it, and its reduced-motion version. It can be still. Inside a design system it comes from composition, content and interaction, not new styles.
 
 Visual and signature choices never break accessibility, working behavior or honest content.

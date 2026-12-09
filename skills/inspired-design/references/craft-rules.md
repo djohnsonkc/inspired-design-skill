@@ -54,7 +54,7 @@ This file has three layers:
 - Strongly recommended, not an AA requirement (WCAG 2.2 SC 2.3.3 Animation from Interactions is Level AAA): honor the user's reduced-motion preference, and let people turn off motion triggered by their interactions unless it is essential. Motion that can trigger vestibular problems should be avoidable.
 
 ### States
-- Interactive elements: default, focus, active, disabled, loading.
+- Interactive elements: default, hover, focus, active, disabled, loading, and success or error where an action has a result.
 - Data views and flows: empty, no results, loading, error, success, partial, overflow, no permission, offline, interrupted.
 - Empty states say what to do next, with the action right there. A first visit may need different help from a return visit.
 - Keep submit enabled until the request starts; then show progress.

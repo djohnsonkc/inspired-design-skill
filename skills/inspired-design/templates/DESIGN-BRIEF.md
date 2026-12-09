@@ -26,7 +26,10 @@ Starred fields matter most. Leave optional sections blank and Claude will use re
 ## Feel (optional)
 - Personality as "X but not Y" pairs (three or four):
 - The one thing that should make it unmistakably this product:
-- Ambition: Quiet / Balanced / Showpiece (how bold the signature moment is; Quiet limits spectacle, not finish; Balanced if blank):
+- Ambition (Balanced if blank; not only motion, visual richness and detail count):
+  - Quiet: finish in states, typography and detail; the signature moment may be still.
+  - Balanced: one signature moment people clearly notice, plus designed transitions for the main state changes.
+  - Showpiece: the signature moment is the centerpiece (an orchestrated entrance, an interactive sequence, or rich visual material); foundation and reduced motion still apply.
 - Desired emotional response, per audience:
 - Visual qualities to embrace or avoid:
 

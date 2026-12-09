@@ -61,8 +61,8 @@ If other design skills are installed, choose one lead and at most two supporting
 For substantial work, show a plan that fits on one screen before writing code.
 
 **Creative freedom**
-- Palette: 4 to 6 named hex values with roles.
-- Type: one family, or two clearly different ones, each with a role; plus the scale.
+- Palette: the colors, each with a role, and why this palette suits the brief.
+- Type: the families, weights and scale, each with a role and a reason.
 - Layout: one sentence of concept, a small ASCII wireframe, the alignment.
 - Signature: the one memorable element, and why it comes from this subject.
 
@@ -93,7 +93,7 @@ Apply `references/craft-rules.md`. In short:
 - Preserve existing behavior unless asked to change it.
 - Keyboard access, visible focus, accessible names, reduced motion.
 
-Creative freedom only: derive the visual language from the subject's world; spend boldness in exactly one place and keep the rest quiet; choose typefaces for this project, not the ones you use everywhere.
+Creative freedom only: derive the visual language from the subject's world; decide where the focal points are and how strong each one is; choose typefaces for this project, not the ones you use everywhere.
 
 ## 6. Quality gate and hand-off
 

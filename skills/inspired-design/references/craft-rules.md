@@ -5,7 +5,7 @@ Apply under every policy. Under Strict or Controlled extension, the system's tok
 This file has three layers:
 - **Universal principles** hold on any platform.
 - **Platform conventions** depend on the platform. Items marked "Web:" apply to the web; on native platforms, apply the platform's own equivalent.
-- **Implementation techniques** are ways of achieving the principles.
+- **Implementation techniques** are ways of achieving the principles. Each says when it works and when another approach is better; none is a default.
 
 ## Universal principles
 
@@ -18,30 +18,25 @@ This file has three layers:
 ### Layout and spacing
 - Let content determine layout; do not force every section into the same grid.
 - One consistent spacing scale, varied on purpose: tight inside a group, clearly more between groups.
-- Prefer space over lines to separate things.
 - Align to few edges. Every new alignment line adds noise.
 - Density follows the surface: spacious for reading and persuading, compact for tools used repeatedly.
 
 ### Type
 - Convention (practitioner guidance): about 45 to 75 characters per line, for sustained reading only. Headings, labels, captions and data are not held to it.
 - Tight line height for large headings; looser for body. Serif body text needs a little more line height than sans.
-- Two or three weights at most.
 - Tabular numerals for columns and comparisons.
 - Convention (practitioner guidance): heading and button case depends on language, brand, audience and platform. The product's existing convention comes first; with none, sentence case is a common starting point.
 - When type is a visual element (headline, big figure), its size, weight and spacing are part of the design.
 
 ### Color
-- Neutrals do most of the work. The accent is rare and means something.
 - Use color for actions, states and identity, one meaning per color across the product.
 - Never signal state by color alone; pair it with text, an icon or a shape.
-- Tint neutrals slightly toward the brand hue rather than pure grey.
 - Check dark mode on its own terms; do not just invert.
 
 ### Motion
 - Motion should communicate orientation, relationships or state changes.
 - Motion answering a user action (open, expand, confirm, reorder, drag) is welcome.
 - Convention (practitioner guidance): about 150 to 250ms with ease-out, for small UI state transitions only. Larger movements need their own timing.
-- Unprompted motion: at most one orchestrated moment per page.
 - Keep motion interruptible.
 - Requirement (WCAG 2.2 SC 2.2.2 Pause, Stop, Hide, Level A): content that moves, blinks or scrolls, starts automatically, lasts more than 5 seconds and is shown alongside other content needs a way to pause, stop or hide it, unless the movement is essential.
 - Strongly recommended, not an AA requirement (WCAG 2.2 SC 2.3.3 Animation from Interactions is Level AAA): honor the user's reduced-motion preference, and let people turn off motion triggered by their interactions unless it is essential. Motion that can trigger vestibular problems should be avoidable.
@@ -82,6 +77,18 @@ This file has three layers:
 - Web: reflow at 200% zoom.
 
 ## Implementation techniques
+
+### Visual design
+
+- **Palette size.** A small palette, such as four to six colors with named roles, works when the product needs a calm, consistent surface, because each color's meaning is easy to learn. It is a starting point, not a limit. Data visualization, illustration-led work and expressive briefs may need many more colors, organized by role.
+- **Typeface and weight counts.** One family, or two clearly different ones, with two or three weights reads as cohesive, because each change of style then signals something. Use more when the brief's voice or a complex hierarchy needs them, as long as each has a role.
+- **Focal hierarchy.** Concentrating the strongest treatment in one place gives the eye a clear entry point, which suits a page with one main message or action. Pages built for scanning, comparison or exploration may work better with several focal points, and an energetic brief may call for a busy, high-contrast surface. Decide where the focal points are and how strong each one is.
+- **Neutral-dominant palettes.** Letting neutrals carry most of the surface and using the accent rarely keeps the accent's meaning clear, which suits tools and content-heavy pages. It is one valid approach among several. Saturated, multi-color or dark and vivid palettes are right when the brief's personality or subject calls for them, as long as each color keeps one meaning.
+- **Tinted neutrals.** Tinting greys slightly toward the main hue is an optional way to make neutrals feel part of the palette. Pure greys are better when color accuracy matters, such as for photography, product imagery or data, or when the system already defines its neutrals.
+- **Grouping with spacing, boundaries or surfaces.** Spacing alone groups well when groups are few and clearly separated, and it keeps a layout light. Lines and borders work better when space is tight, in dense tables and lists, or when items must align across a long row. A filled surface works when a group is one object people act on, or must stand apart from a busy background. Choose whichever makes the groups easiest to tell apart.
+- **Unprompted motion.** Judge it by purpose (does it show orientation, relationships or state, or set a mood the brief asks for?), by distraction (does it pull attention from the task or the reading?) and by accessibility (does it meet the motion requirements above?). There is no fixed count.
+
+### Code
 
 - Web: animate `transform` and `opacity`; list transition properties explicitly.
 - Web: images have width and height; no layout shift on load.

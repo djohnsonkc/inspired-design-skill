@@ -1,6 +1,6 @@
 ---
 name: inspired-design
-description: Use when creating, extending, refining or auditing any web or app interface (page, screen, flow, component, prototype, dashboard, marketing site, embedded widget). Works from a who/what/why/feel/how brief, studies reference sites as principles, avoids generic AI-looking design, follows an existing design system when there is one, and reports only what it actually verified.
+description: Use when creating, extending, refining or auditing any web or app interface (page, screen, flow, component, prototype, dashboard, marketing site). Works from a who/what/why/feel/how brief, studies reference sites as principles, avoids generic AI-looking design, follows an existing design system when there is one, and reports only what it actually verified.
 ---
 
 # Inspired Design
@@ -16,7 +16,7 @@ Generic AI-looking design ("slop") is not a color or a font. It is a default nob
 | New product, page, screen or flow | Every step |
 | New component or section | Short brief, plan, tell scan, quality gate |
 | Small change or fix | Preserve scope; follow surrounding code; quality gate on what changed |
-| Review or audit | Steps 1, 2 and 7 only; report, do not edit |
+| Review or audit | Steps 1, 2 and 6 only; report, do not edit |
 
 ## 1. Establish context and mode
 
@@ -31,7 +31,7 @@ Use `templates/DESIGN-BRIEF.md`. If the person gave a filled brief, use it. If t
 
 The fields that matter most: **the single most important job per surface**, **real content**, **what each reference should teach**, and **acceptance criteria**.
 
-If the product has more than one surface (marketing site, app, admin, embedded widget, email), name each one. Each surface gets its own job, density and acceptance criteria.
+If the product has more than one surface (marketing site, app, admin, email), name each one. Each surface gets its own job, density and acceptance criteria.
 
 ## 2. Establish design authority
 
@@ -95,17 +95,7 @@ Apply `references/craft-rules.md`. In short:
 
 Creative freedom only: derive the visual language from the subject's world; spend boldness in exactly one place and keep the rest quiet; choose typefaces for this project, not the ones you use everywhere.
 
-## 6. Embedded and secondary surfaces
-
-When the work renders inside someone else's product (widgets, tours, chat bubbles, embeds):
-- The host's content and identity come first. Guidance is noticeable, not dominant.
-- Inherit or expose customization (color, radius, font, light/dark) rather than imposing a brand.
-- Always provide a clear exit. Manage focus on open and close. Never cover essential host controls.
-- Survive dynamic layouts, scrolling containers, zoom and single-page app navigation.
-
-When the work is a tool panel (side panel, inspector, settings), favor compact consistent controls, predictable navigation, immediate feedback and progressive disclosure. No marketing headings or decorative imagery.
-
-## 7. Quality gate and hand-off
+## 6. Quality gate and hand-off
 
 Read `references/quality-gate.md`.
 

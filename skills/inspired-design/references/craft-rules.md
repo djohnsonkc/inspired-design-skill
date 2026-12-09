@@ -16,7 +16,7 @@ Apply under every policy. Under Strict or Controlled extension, the system's tok
 - Density follows the surface: spacious for reading and persuading, compact for tools used repeatedly.
 
 ## Type
-- Body line length about 45 to 75 characters. Body text 16px or larger on the web; tool panels may go to 14px with care.
+- Body line length about 45 to 75 characters. Body text 16px or larger on the web; dense tools and data-heavy interfaces may go to 14px with care.
 - Tight line height for large headings; looser for body. Serif body text needs a little more line height than sans.
 - Two or three weights at most.
 - Tabular numerals for columns and comparisons.

@@ -34,13 +34,6 @@ These principles apply whatever the system is built with: utility classes, CSS v
 - Compose styles with the same utilities and patterns existing components use.
 - Keep the accessibility behavior of underlying primitives (dialogs, popovers, menus, selects). Never hand-roll replacements.
 
-## Embedded runtimes
-
-When the system ships UI into other people's products (widgets, tours, embeds):
-- Keep its defaults neutral and expose customization (accent, radius, font, light/dark/auto, custom CSS) instead of imposing the vendor brand.
-- Scope styles so nothing leaks into the host, and nothing from the host breaks the component.
-- Keep the runtime's size and dependency budget as a hard constraint.
-
 ## Hand-off additions
 
 - Component map as built (region to component).

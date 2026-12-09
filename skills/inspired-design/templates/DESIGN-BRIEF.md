@@ -12,7 +12,7 @@ Starred fields matter most. Leave optional sections blank and Claude will use re
 
 ## What
 - Product or feature:
-- Surfaces in scope (marketing site / app screens / side panel / embedded widget / email ...):
+- Surfaces in scope (marketing site / app screens / admin / email ...):
 - * Single most important job, per surface (one sentence, name the action):
 - * Real content and data (paste real copy, real rows, real error text, real numbers; no lorem ipsum):
 - Primary tasks and flows:

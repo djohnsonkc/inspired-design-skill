@@ -42,7 +42,7 @@ Starred fields matter most. Leave optional sections blank and Claude will use re
 - Design system name:
 - Built on (styling approach, component library, platform):
 - Component library and import paths:
-- Storybook or documentation URLs:
+- Component documentation URLs:
 - Token and theme locations (token or theme definitions, configuration files):
 - Existing screens or patterns to match:
 - Restrictions on dependencies and new components:
@@ -87,7 +87,7 @@ An example of a filled-in block. Replace the bracketed parts with your own detai
 - Design system name: [Your design system]
 - Built on: [styling approach], [component library]
 - Component library and import paths: [package name or path alias]
-- Storybook or documentation URLs: [URL]
+- Component documentation URLs: [URL]
 - Token and theme locations: [token or theme file path], [configuration file path]
 - Existing screens or patterns to match: [screen name and file path]
 - Restrictions: no new UI libraries; no raw values outside the tokens; new components proposed, not added

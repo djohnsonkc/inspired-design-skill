@@ -35,7 +35,7 @@ If the product has more than one surface (marketing site, app, admin, embedded w
 
 ## 2. Establish design authority
 
-Inspect existing screens, package manifests, component exports, theme tokens, Storybook and project docs before designing. Then set the policy:
+Inspect existing screens, package manifests, component exports, theme tokens, component documentation and project docs before designing. Then set the policy:
 
 - **Strict**: approved components and semantic tokens only. No new dependencies, tokens or replacement components without approval. Compose existing primitives; report genuine gaps.
 - **Controlled extension**: follow the system; propose justified additions, labeled, with reuse and migration notes.

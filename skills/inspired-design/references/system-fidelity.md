@@ -23,15 +23,16 @@ Inside a design system, distinctiveness comes from composition, hierarchy, densi
 
 7. **Tells still apply** to structure, copy, motion and states (`tells.md`). Skip the "Whole look" tells; the system owns the look.
 
-## Tailwind CSS and shadcn/ui based systems
+## Working with the project's stack
 
-- Learn the theme from `components.json`, the Tailwind config and the global CSS that defines the CSS variables.
-- Use semantic utilities backed by theme variables: `bg-background`, `text-foreground`, `text-muted-foreground`, `border-border`, `bg-primary`, `ring-ring` and so on.
-- Avoid raw palette classes (`bg-slate-900`, `text-blue-600`) and arbitrary values (`p-[13px]`, `text-[#333]`) unless the system itself uses them.
-- Import components from the project's own library path (for example `@company/ui` or `@/components/ui`). Do not run a fresh `shadcn add` that creates a parallel copy.
-- Change appearance through the component's variant definitions (for example `cva`), not by piling overrides into `className`.
-- Compose classes with `cn()` (or the project's equivalent) the way existing components do.
-- Keep Radix or other headless primitives' accessibility behavior intact; do not replace a Dialog, Popover or Select with a hand-rolled one.
+These principles apply whatever the system is built with: utility classes, CSS variables, CSS-in-JS, preprocessors or a native platform.
+
+- Learn the system from its own sources: token or theme definitions, the component library's exports and docs, and configuration files. Never assume a framework's defaults.
+- Use the system's semantic tokens, never raw values or a framework's built-in palette, unless the system itself does that.
+- Import from the project's own component library. Never generate or install a parallel copy.
+- Change appearance through the component's own variant or theming mechanism, not one-off overrides.
+- Compose styles with the same utilities and patterns existing components use.
+- Keep the accessibility behavior of underlying primitives (dialogs, popovers, menus, selects). Never hand-roll replacements.
 
 ## Embedded runtimes
 

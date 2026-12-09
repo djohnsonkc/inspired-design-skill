@@ -40,10 +40,10 @@ Starred fields matter most. Leave optional sections blank and Claude will use re
 ## Existing design system (optional; filling this in sets the policy)
 - Policy: Strict / Controlled extension / Creative freedom
 - Design system name:
-- Built on (e.g. Tailwind CSS, shadcn/ui, Radix):
+- Built on (styling approach, component library, platform):
 - Component library and import paths:
 - Storybook or documentation URLs:
-- Token and theme locations (Tailwind config, CSS variables file, components.json):
+- Token and theme locations (token or theme definitions, configuration files):
 - Existing screens or patterns to match:
 - Restrictions on dependencies and new components:
 - Known gaps or deprecated components:
@@ -79,17 +79,17 @@ Done when: [checkable criterion].
 
 ## Design system block example
 
-An example for a product built on Tailwind CSS and shadcn/ui. Replace the bracketed parts with real paths.
+An example of a filled-in block. Replace the bracketed parts with your own details.
 
 ```
 ## Existing design system
 - Policy: Strict for product screens; Controlled extension for exploratory prototypes
 - Design system name: [Your design system]
-- Built on: Tailwind CSS, shadcn/ui
-- Component library and import paths: [package name or path alias, e.g. @acme/ui]
+- Built on: [styling approach], [component library]
+- Component library and import paths: [package name or path alias]
 - Storybook or documentation URLs: [URL]
-- Token and theme locations: [tailwind config path], [globals.css path], [components.json path]
+- Token and theme locations: [token or theme file path], [configuration file path]
 - Existing screens or patterns to match: [screen name and file path]
-- Restrictions: no new UI libraries; no raw palette classes; new components proposed, not added
+- Restrictions: no new UI libraries; no raw values outside the tokens; new components proposed, not added
 - Known gaps or deprecated components: [list]
 ```

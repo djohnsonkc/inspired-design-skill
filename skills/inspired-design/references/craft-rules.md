@@ -69,7 +69,7 @@ This file has three layers:
 
 ### Accessibility and robustness
 - Requirement (WCAG 2.2 SC 1.4.3 Contrast (Minimum), Level AA): text at least 4.5:1, large text at least 3:1, except text in inactive controls, pure decoration and logotypes. Large means at least 18pt, or 14pt bold (Web: 24 CSS px, or about 18.7 CSS px bold); small bold text is not large. Measure text on tints and in hover and selected states too.
-- Requirement (WCAG 2.2 SC 1.4.11 Non-text Contrast, Level AA): UI component boundaries, their states and meaningful graphics at least 3:1 against adjacent colors.
+- Requirement (WCAG 2.2 SC 1.4.11 Non-text Contrast, Level AA): UI component boundaries, their states and meaningful graphics at least 3:1 against adjacent colors, except inactive components and components whose appearance is determined by the user agent.
 - Everything keyboard operable, visible focus, logical order.
 - Real buttons and links, headings in order, labels on inputs, alt text on meaningful images.
 - Overlays follow their pattern. Modal dialogs move focus in, contain it, close with Escape and return focus on close. Non-modal popovers, menus and drawers do not trap focus, close predictably and return focus where people expect.

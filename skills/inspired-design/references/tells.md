@@ -10,7 +10,7 @@ None of the Reflex patterns is categorically forbidden. Where the brief explicit
 
 ## Floor (never ships)
 
-- Text below 4.5:1 or large text below 3:1 (SC 1.4.3, Level AA); UI boundaries, states or meaningful graphics below 3:1 (SC 1.4.11, Level AA). Small bold text is not large text.
+- Text below 4.5:1 or large text below 3:1 (SC 1.4.3, Level AA); UI boundaries, states or meaningful graphics below 3:1, except inactive components and components whose appearance is determined by the user agent (SC 1.4.11, Level AA). Small bold text is not large text.
 - No visible keyboard focus, or outlines removed with no replacement.
 - Clickable non-interactive elements (Web: `div` or `span`) instead of a button or link; informational elements that look like buttons.
 - Inputs or icon-only buttons without an accessible name.

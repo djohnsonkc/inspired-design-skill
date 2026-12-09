@@ -10,7 +10,7 @@ Guidance for Claude when working in this repository.
 
 The goal is an exceptional interface design skill, not merely an anti-slop filter. It should combine design judgment, creative expression, usability, craft, accessibility and production-quality code, and it must never settle into a recognizable house style of its own.
 
-Development and benchmarking happen in a separate private lab repo (`inspired-design-lab`). Its `CLAUDE.md` and `HANDOFF.md` hold the spec, the roles (Claude: architecture and testing; ChatGPT: research and critique; Dywayne: final judgment) and the current state. Ship changes here only after they have been tested there.
+Test every change by building the same task with and without it and comparing the rendered results before shipping.
 
 ## Layout
 

@@ -76,11 +76,11 @@ For substantial work, show a plan that fits on one screen before writing code. P
 - Layout: one sentence of concept and a small ASCII wireframe.
 
 **Then, under every policy**
-- Ambition: Quiet, Balanced or Showpiece, from the brief (Balanced if not stated). It sets how bold the signature moment is, never how finished the states are. Ambition is not only motion; visual richness and fine detail count.
+- Ambition: Quiet, Balanced or Showpiece, from the brief (Balanced if not stated). It sets how bold the signature moment is, never how finished the states are. Its avenues: composition and rhythm, expressive typography, color relationships and richness, imagery and illustration, content and storytelling, interaction craft, meaningful motion, remarkable task efficiency. Motion is one avenue, not the measure.
   - Quiet: finish lives in states, typography and detail. The signature moment may be still, or a small response to use.
   - Balanced: one signature moment people clearly notice, through motion, interaction or visual material, plus designed transitions for the main state changes.
   - Showpiece: the signature moment is the centerpiece, such as an orchestrated entrance, a scroll-driven or interactive sequence, or rich visual material (illustration, expressive type, depth, texture) where the brief supports it. The foundation and reduced motion still apply.
-- Signature moment: the one thing people will remember, where it comes from in the subject's world, how it responds when someone uses it, and its reduced-motion version. It can be still. Inside a design system it comes from composition, content and interaction, not new styles.
+- Signature moment: the one thing people will remember, where it comes from in the subject's world, how it responds when someone uses it, and its reduced-motion version. It can come from composition, typography, content or interaction efficiency, not only motion; inside a design system, from these rather than new styles. If no separate moment fits, say so with a reason from the brief. At Showpiece, only the brief itself can waive it.
 
 Visual and signature choices never break accessibility, working behavior or honest content.
 
@@ -92,7 +92,7 @@ Offer alternatives only when they differ materially in structure or concept, not
 
 Apply `references/craft-rules.md`. In short:
 
-- Semantic HTML and accessible primitives first.
+- Semantic structure and accessible primitives first (Web: semantic HTML).
 - Structure before styling: group by how users think about the task, make location and the next step clear, and let the system do the work it can.
 - Hierarchy from size, weight and space before color and boxes. One dominant action per decision; secondary actions are visibly secondary.
 - Layout and density fit the task and surface, not a fashionable template. Every container earns its place.
@@ -101,7 +101,7 @@ Apply `references/craft-rules.md`. In short:
 - Loading, empty, no-results, error, success, disabled, permission, offline and overflow states where they apply.
 - Preserve existing behavior unless asked to change it.
 - Keyboard access, visible focus, accessible names, reduced motion.
-- Build the signature moment, and show state changes rather than just swapping them (motion and polish in the craft rules).
+- Build the signature moment, if the plan has one. Show state changes with motion where it helps people follow them, and immediately where it adds nothing (motion and polish in the craft rules).
 
 Creative freedom only: derive the visual language from the subject's world; decide where the focal points are and how strong each one is; choose typefaces for this project, not the ones you use everywhere.
 

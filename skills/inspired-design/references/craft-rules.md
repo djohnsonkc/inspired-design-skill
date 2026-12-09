@@ -54,7 +54,7 @@ This file has three layers:
 - Strongly recommended, not an AA requirement (WCAG 2.2 SC 2.3.3 Animation from Interactions is Level AAA): honor the user's reduced-motion preference, and let people turn off motion triggered by their interactions unless it is essential. Motion that can trigger vestibular problems should be avoidable.
 
 ### States
-- Interactive elements: default, hover, focus, active, disabled, loading, and success or error where an action has a result.
+- Interactive elements: default, hover (where there is a pointer), focus, active, disabled, loading, and success or error where an action has a result.
 - Data views and flows: empty, no results, loading, error, success, partial, overflow, no permission, offline, interrupted.
 - Empty states say what to do next, with the action right there. A first visit may need different help from a return visit.
 - Keep submit enabled until the request starts; then show progress.
@@ -68,9 +68,11 @@ This file has three layers:
 - Second person, active voice, plain verbs, consistent terminology, no filler.
 
 ### Accessibility and robustness
-- Contrast 4.5:1 for text, 3:1 for large text and UI boundaries. Large means at least 24px, or about 18.7px bold; small bold text is not large. Measure text on tints and in hover and selected states too.
+- Requirement (WCAG 2.2 SC 1.4.3 Contrast (Minimum), Level AA): text at least 4.5:1, large text at least 3:1, except text in inactive controls, pure decoration and logotypes. Large means at least 18pt, or 14pt bold (Web: 24 CSS px, or about 18.7 CSS px bold); small bold text is not large. Measure text on tints and in hover and selected states too.
+- Requirement (WCAG 2.2 SC 1.4.11 Non-text Contrast, Level AA): UI component boundaries, their states and meaningful graphics at least 3:1 against adjacent colors.
 - Everything keyboard operable, visible focus, logical order.
 - Real buttons and links, headings in order, labels on inputs, alt text on meaningful images.
+- Overlays follow their pattern. Modal dialogs move focus in, contain it, close with Escape and return focus on close. Non-modal popovers, menus and drawers do not trap focus, close predictably and return focus where people expect.
 - Responsive at the widths the surface actually supports; no sideways scroll.
 - Long strings and large numbers do not break layout.
 - Format dates and numbers for the user's locale, not with hardcoded formats.
@@ -85,7 +87,8 @@ This file has three layers:
 - Web: ARIA only where native semantics fall short.
 - Web, requirement (WCAG 2.2 SC 2.5.8 Target Size (Minimum), Level AA): pointer targets are at least 24 by 24 CSS px, except when undersized targets are spaced so that a 24 CSS px circle centered on each does not overlap another target or another undersized target's circle; an equivalent control on the same page meets the size; the target is inline in a sentence or its size is constrained by the line height of the surrounding text; the size is set by the user agent and not changed by the author; or a particular presentation is essential or legally required.
 - Web: aim for 44 by 44 CSS px on touch (WCAG 2.2 SC 2.5.5 Target Size (Enhanced), Level AAA).
-- Web: reflow at 200% zoom.
+- Web, requirement (WCAG 2.2 SC 1.4.4 Resize Text, Level AA): text resizes to 200% without loss of content or function, except captions and images of text.
+- Web, requirement (WCAG 2.2 SC 1.4.10 Reflow, Level AA): content fits a 320 CSS px wide viewport without scrolling in two directions, except parts that need two-dimensional layout, such as data tables, maps and diagrams.
 
 ## Implementation techniques
 
@@ -101,11 +104,11 @@ This file has three layers:
 
 ### Motion and polish
 
-- **Motion that explains change.** Animate what changed: something entering, leaving, reordering or changing state, or a control causing a result elsewhere. It shows people what happened. Skip it for actions repeated many times a minute, where it only slows people down.
-- **One orchestrated entrance per view.** A single staged entrance can set the tone; a second competes with it and delays the content.
+- **Motion that explains change.** Animating something entering, leaving, reordering or changing state, or a control causing a result elsewhere, shows people what happened. An immediate change is correct when motion adds nothing, such as for actions repeated many times a minute or changes people already expect.
+- **Orchestrated entrances.** A staged entrance can set the tone on a page people arrive at for the first time. Skip it on screens people return to often, where it delays work. More than one per view competes with itself.
 - **Pending and result.** Async actions show that they started and how they ended. Delay the pending indicator briefly so fast responses do not flash it.
 - **Skeletons.** A placeholder shaped like the final layout suits longer waits where the layout is known, and should hand over to the content without a jump. For short waits, show nothing.
-- **Spatial continuity.** Open panels, menus and details from the element that triggered them, and close them back to it, so people keep their place.
+- **Spatial continuity.** When a panel, menu or detail view belongs to the element that opened it, opening from and closing back to that element helps people keep their place. When the relationship is not spatial, a fade or an immediate change is clearer.
 - **Timing with roles.** Name durations by role (feedback, transition, entrance) and reuse them. Under a system, use its motion tokens.
 - **Reduced motion keeps the meaning.** Replace movement with a crossfade or an instant change; keep the feedback itself.
 

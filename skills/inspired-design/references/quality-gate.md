@@ -12,15 +12,15 @@ Check in this order: foundation, then identity, then polish. A strong result in 
 | Composition | Layout fits the content; sections share widths and edges unless a break is deliberate; every container and decoration earns its place through information, function or character. |
 | Affordance | Interactive and informational elements are distinguishable; nothing informational looks clickable; the same action looks the same everywhere. |
 | Workflow | People can tell where they are and get back; actions, feedback, recovery and all relevant states work; the interface does not make people do work the system could do. |
-| Accessibility | Keyboard, focus visibility and order, names and labels, contrast, zoom and reflow, target size, auto-moving content; WCAG 2.2 AA unless the project says otherwise. Reduced motion honored as strongly recommended practice (AAA). |
+| Accessibility | Keyboard, focus visibility and order, names and labels, contrast (SC 1.4.3 and 1.4.11, AA), text resize to 200% (SC 1.4.4, AA), reflow (Web: 320 CSS px; SC 1.4.10, AA), target size (SC 2.5.8, AA), auto-moving content (SC 2.2.2, A); WCAG 2.2 AA unless the project says otherwise. Reduced motion honored as strongly recommended practice (AAA). |
 | Responsiveness | Relevant widths, overflow, touch targets and supported themes inspected; narrow layouts recomposed, not shrunk. |
 | Content | Real or clearly labeled content; no invented claims; current vs future features distinguished; consistent terms. |
 | Engineering | Existing behavior preserved; relevant build and tests run; no unnecessary dependencies. |
 | **Identity** | |
 | System fidelity | Approved components, semantic tokens and conventions are reused; gaps are reported, not papered over. |
-| Distinctiveness | No unjustified Reflex tells (`tells.md`); the signature moment is present at the brief's ambition, comes from the subject and works with reduced motion. Also look for patterns this skill itself tends to repeat across projects. |
+| Distinctiveness | No unjustified Reflex tells (`tells.md`); the signature moment, or the plan's reason for having none, fits the brief's ambition, comes from the subject and works with reduced motion. Also look for patterns this skill itself tends to repeat across projects. |
 | **Polish** | |
-| Craft | Consistent alignment, iconography, copy and motion; state changes shown, not just swapped; Finish tells addressed where cheap. |
+| Craft | Consistent alignment, iconography, copy and motion; state changes animated where motion helps people follow them, immediate where it adds nothing; Finish tells addressed where cheap. |
 
 Priority when fixing: blockers (broken task or accessibility), then major usability, then polish. In Audit mode, report rather than edit. In other modes, fix within scope, then recheck.
 
@@ -40,7 +40,7 @@ Use these when a dimension needs a closer look, or for an audit. They come in th
 **Focus**
 - Visible focus on everything interactive.
 - Sticky headers, footers and overlays never cover the focused element.
-- Focus moves into opened dialogs and menus and returns to its origin on close.
+- Modal dialogs move focus in, contain it, close with Escape and return focus on close. Non-modal popovers, menus and drawers do not trap focus, close predictably and return focus where people expect.
 
 **Forms**
 - Pasting never blocked.

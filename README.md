@@ -12,7 +12,7 @@ Because good design should be more than functional. It should be remarkable.
 
 Inspired Design is an open-source AI design skill from Inspired Effect, LLC. It guides AI through a deliberate design process informed by the audience, purpose, context and desired experience, rather than predefined aesthetics or fashionable patterns.
 
-It designs web and application interfaces: pages, screens, flows, components, prototypes and dashboards, new or existing. Native platforms are only partly covered; web-specific checks are labeled, and the AI applies each platform's own equivalent elsewhere.
+It is intended for web and application interfaces: pages, screens, flows, components, prototypes and dashboards, new or existing. Native platforms are only partly covered; web-specific checks are labeled, and the AI applies each platform's own equivalent elsewhere.
 
 **Status: experimental.** Being benchmarked and refined.
 
@@ -38,7 +38,7 @@ For better results, fill in [the design brief template](skills/inspired-design/t
 
 > **Teach design judgment, not design taste.**
 
-Inspired Design holds strong standards of quality and no recognizable house style. It is a design methodology for AI-assisted creation, not an aesthetic preset, and it is not tied to one AI provider.
+Inspired Design aims for strong standards of quality and no recognizable house style. It is a design methodology for AI-assisted creation, not an aesthetic preset, and it is not tied to one AI provider.
 
 It brings together three disciplines. All three are essential, and none excuses a failure in another.
 
@@ -48,7 +48,7 @@ It brings together three disciplines. All three are essential, and none excuses 
 
 How these show depends on the product, audience and context. A remarkable enterprise application and a remarkable marketing site look very different.
 
-It challenges generic decoration and generic minimalism equally; both are defaults nobody questioned. Familiar patterns stay when they serve people. It never swaps one predictable convention for another.
+It is designed to challenge generic decoration and generic minimalism equally; both are defaults nobody questioned. Familiar patterns stay when they serve people. It aims never to swap one predictable convention for another.
 
 ## How it works
 
@@ -56,7 +56,7 @@ The process scales to the job: every step for a new product, page or flow; a sho
 
 1. **Context and mode.** Work from a brief. For a loose request, the AI drafts the brief, marks its guesses and confirms before large work.
 2. **Design authority.** Inspect the existing project and decide how much freedom the design system allows (see [design systems](#design-systems)).
-3. **References.** Learn transferable principles from inspiration, never layouts, branding or copy. The AI says when it could not see a reference.
+3. **References.** Learn transferable principles from inspiration, never layouts, branding or copy. The AI is instructed to say when it could not see a reference.
 4. **Plan, then check.** Hierarchy, flows and states first. Then one organizing concept; for new work, three directions that differ in concept, chosen on fit to the brief. Then ambition, a signature moment and theme. Any choice that would suit any product is justified or changed.
 5. **Build.** Semantic structure, real content, every relevant state, accessible interaction, and existing behavior preserved.
 6. **Evaluate and hand off.** Render and inspect where tools allow, fix within scope, and report what was verified.
@@ -68,7 +68,7 @@ Ambition sets how far craft and the signature moment go, never what gets built. 
 | Level | What it means |
 | --- | --- |
 | **Quiet** | Finish lives in states, typography and detail. The signature moment may be still. |
-| **Balanced** | One signature moment people clearly notice, plus designed transitions for the main state changes. The default. |
+| **Balanced** | One signature moment people clearly notice, plus designed transitions for the main state changes. The plan may omit a separate moment if it gives a reason from the brief; only at Showpiece must the brief itself waive it. The default. |
 | **Showpiece** | The signature moment is the centerpiece, where the brief supports it. Accessibility and reduced motion still apply. |
 
 When the brief leaves ambition blank, it is inferred only from words about stakes or scale, such as "quiet" or "launch", never from personality words, and the inference is stated.
@@ -97,6 +97,8 @@ Product requirements, accessibility and design system constraints outrank aesthe
 ## Installation and platform compatibility
 
 There are two integration methods, and they are not equivalent.
+
+The `main` branch is the working branch and may include changes still being benchmarked. Once release tags exist, install from the latest tag.
 
 - **The full skill** (recommended): the complete process, plus reference files loaded on demand for composition, typography, craft, system fidelity, common defaults and the quality gate.
 - **The condensed instructions:** [one file](docs/DESIGN-INSTRUCTIONS.md) to paste into any tool's standing instructions. It is a condensed alternative that has not been benchmarked and may be less effective, because it lacks the reference files.
@@ -148,13 +150,13 @@ Paste everything below the line in [DESIGN-INSTRUCTIONS.md](docs/DESIGN-INSTRUCT
 
 ## Quality and verification
 
-Before hand-off, the AI checks its work in a fixed order, and a later group never excuses a failure in an earlier one:
+Before hand-off, the skill directs the AI to check its work in a fixed order, and a later group never excuses a failure in an earlier one:
 
 1. **Foundation:** purpose, hierarchy, composition, affordance, workflow, accessibility, responsiveness, content and engineering.
 2. **Identity:** design system fidelity and distinctiveness.
 3. **Polish:** craft.
 
-Where tools allow, it renders the real interface at the widths and themes that matter and judges the image, not the code. Each check is reported as **Pass**, **Needs work** or **Not verified**, with evidence. It never claims verification it did not perform, and code that compiles is not treated as finished.
+Where tools allow, it renders the real interface at the widths and themes that matter and checks functional behavior, interaction and accessibility, such as keyboard use, focus and every relevant state, not only the visuals. Each check is reported as **Pass**, **Needs work** or **Not verified**, with evidence; the AI is instructed never to claim verification it did not perform, and not to treat code that compiles as finished.
 
 ## Credits and license
 

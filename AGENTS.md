@@ -67,6 +67,11 @@ AGENTS.md                        This file. CLAUDE.md imports it.
 
 Design quality is judged visually, so verify by building, not by reading.
 
+**What needs a benchmark.** Comparative benchmarking is required for any change that can affect skill behavior: anything in `skills/` that can change output, and the paste-in text below the line in `docs/DESIGN-INSTRUCTIONS.md`. Documentation corrections outside the runtime need an accuracy check against the skill, not a benchmark.
+
+**How to benchmark.**
+
+
 - **Three comparison groups:** no skill, the previous version, and the candidate.
 - **Frozen commits.** Pin each version to a commit and benchmark against the pin, never a moving branch.
 - **Never run benchmark builds inside this repo.** Its agent instructions would load into every build. Use a separate folder with a clone pinned to the commit under test.
@@ -78,9 +83,13 @@ Design quality is judged visually, so verify by building, not by reading.
 - **Instruction cost and procedural overhead** across task sizes, from a small visual fix to a new product.
 - **UX quality and visual quality judged separately,** so a visual gain never hides a loss in usability, accessibility or completeness. Render at the widths that matter (for example 360, 768 and 1280 px) and compare side by side.
 
-Benchmark briefs and results are kept outside this repository. If the candidate does not improve on the previous version, the change probably doesn't belong.
+Benchmark briefs and results are kept outside this repository.
+
+**Acceptance.** A candidate is accepted when it improves on the previous version without regressing anything. A clear gain in integrity, accessibility, portability or efficiency qualifies even when visual quality is unchanged. If it improves nothing, the change probably doesn't belong.
 
 ## Packaging a release
+
+Each benchmarked version that is accepted gets a semantic version tag (for example `v0.3.0`), and the README points users at the latest tag. `main` is the working branch.
 
 ```bash
 cd skills && zip -r ../inspired-design-skill.zip inspired-design && cd ..

@@ -63,6 +63,8 @@ For substantial work, show a plan that fits on one screen before writing code. P
 **First, under every policy**
 - Primary action and information hierarchy per surface.
 - Flows and the states each one needs.
+- Concept: before choosing palette, type or layout, derive one organizing idea from the purpose, audience, subject and desired experience. State how it shows in composition, typography, color, imagery, content and behavior. Inside a design system, express it through the system's own components and tokens.
+- Divergence, for a new product, page or flow only: sketch three concepts that differ in their organizing idea, not just color or type. At least one must not be the first obvious metaphor for the subject. Choose on merit against the brief; the familiar one may win when it serves people best. Record the choice, the runner-up and why. If the person asked for options, present the concepts instead of choosing.
 
 **Creative freedom**
 - Palette: the colors, each with a role, and why this palette suits the brief.
@@ -76,17 +78,16 @@ For substantial work, show a plan that fits on one screen before writing code. P
 - Layout: one sentence of concept and a small ASCII wireframe.
 
 **Then, under every policy**
-- Ambition: Quiet, Balanced or Showpiece, from the brief (Balanced if not stated). It sets how bold the signature moment is, never how finished the states are. Its avenues: composition and rhythm, expressive typography, color relationships and richness, imagery and illustration, content and storytelling, interaction craft, meaningful motion, remarkable task efficiency. Motion is one avenue, not the measure.
+- Ambition: Quiet, Balanced or Showpiece, from the brief. When the field is blank, infer it from the brief's own words (for example "quiet" or "launch") and say so; use Balanced only when the brief gives no signal. It sets how bold the signature moment is, never how finished the states are. Its avenues: composition and rhythm, expressive typography, color relationships and richness, imagery and illustration, content and storytelling, interaction craft, meaningful motion, remarkable task efficiency. Motion is one avenue, not the measure.
   - Quiet: finish lives in states, typography and detail. The signature moment may be still, or a small response to use.
   - Balanced: one signature moment people clearly notice, through motion, interaction or visual material, plus designed transitions for the main state changes.
   - Showpiece: the signature moment is the centerpiece, such as an orchestrated entrance, a scroll-driven or interactive sequence, or rich visual material (illustration, expressive type, depth, texture) where the brief supports it. The foundation and reduced motion still apply.
 - Signature moment: the one thing people will remember, where it comes from in the subject's world, how it responds when someone uses it, and its reduced-motion version. It can come from composition, typography, content or interaction efficiency, not only motion; inside a design system, from these rather than new styles. If no separate moment fits, say so with a reason from the brief. At Showpiece, only the brief itself can waive it.
+- Theme: which themes are justified, the initial appearance, and how saved and system preferences are respected, with the reason. Explicit requirements and the design system come first.
 
 Visual and signature choices never break accessibility, working behavior or honest content.
 
 Then check every decision: "Would I have made this same choice for a different product?" If yes, it is a default. Justify it from the brief or change it, and say what changed. Scan the plan against `references/tells.md` (Floor tells never ship; Reflex tells need a stated reason; Finish tells are polish).
-
-Offer alternatives only when they differ materially in structure or concept, not just color.
 
 ## 5. Build with craft
 

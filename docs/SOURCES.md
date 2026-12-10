@@ -31,6 +31,15 @@ If you install any of them alongside this skill:
 - WCAG 2.2, w3.org/TR/WCAG22/: accessibility requirements.
 - GOV.UK Design System, design-system.service.gov.uk: task-oriented, accessible patterns.
 
+## Motion, interaction and art direction
+
+The motion and art direction references were shaped by a research brief that named the following as starting points. They are listed for attribution and further reading, not as styles to follow; award recognition was not treated as evidence of good usability.
+
+- Example experiences: apple.com/airpods-pro, stripe.com, linear.app, lusion.co, immersive-g.com, locomotive.ca, activetheory.net, obys.agency, cuberto.com, bruno-simon.com, hellomonday.com, resn.com.
+- Discovery galleries: awwwards.com, thefwa.com, cssdesignawards.com, recent.design, siteinspire.com, land-book.com, hoverstat.es, minimal.gallery, mobbin.com, pageflows.com, regards.design.
+- Techniques: Codrops (tympanus.net/codrops), GSAP showcase (gsap.com/showcase), Olivier Larose's blog (blog.olivierlarose.com), Osmo (osmo.supply), Motion (motion.dev), scroll-driven-animations.style, MDN View Transition API (developer.mozilla.org/en-US/docs/Web/API/View_Transition_API).
+- Requirements: WCAG 2.2 SC 2.2.2 Pause, Stop, Hide; SC 2.3.3 Animation from Interactions; SC 2.5.1 Pointer Gestures; SC 2.5.7 Dragging Movements.
+
 ## Known disagreements
 
 - Heading and button case: Vercel's guidelines suggest Title Case; Anthropic's skill suggests sentence case. This skill follows the product's existing convention and falls back to sentence case.

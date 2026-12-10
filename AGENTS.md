@@ -32,6 +32,8 @@ skills/inspired-design/          The skill. This folder is what users install.
   references/                    Loaded on demand:
     composition.md               Layout judgment: weight, proportion, rhythm, density, grids, recomposition.
     typography.md                Type judgment and font sourcing.
+    motion-and-interaction.md    Motion language, choreography, scroll, transitions, interaction, 3D, reduced motion.
+    art-direction-and-assets.md  Visual idea across imagery, asset sourcing and media craft.
     craft-rules.md               Principles, platform conventions and techniques for building.
     system-fidelity.md           Rules for working inside a design system.
     tells.md                     Floor, Reflex and Finish defaults.

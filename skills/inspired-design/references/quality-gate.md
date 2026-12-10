@@ -1,6 +1,6 @@
 # Quality gate
 
-Mark each relevant dimension **Pass**, **Needs work** or **Not verified**, with evidence (what you rendered, ran or read), and say briefly why any dimension does not apply. Do not invent numerical scores. Do not claim WCAG conformance from automated checks alone.
+Mark each relevant dimension **Pass**, **Needs work** or **Not verified**, with evidence (what you rendered, ran or read), and say briefly why any dimension does not apply. Do not invent numerical scores. Do not claim WCAG conformance from automated checks alone. Mark motion, scroll and interaction Not verified when only static screenshots were inspected.
 
 Check in this order: foundation, then identity, then polish. A strong result in a later group never excuses a failure in an earlier one.
 
@@ -60,13 +60,19 @@ Use these when a dimension needs a closer look, or for an audit. They come in th
 
 **Motion**
 - Auto-moving content that lasts more than 5 seconds can be paused, stopped or hidden, unless the movement is essential (SC 2.2.2, Level A).
-- Reduced-motion preference respected (strongly recommended; SC 2.3.3 is Level AAA). Animations interruptible.
+- Reduced-motion preference respected (strongly recommended; SC 2.3.3 is Level AAA), verified with the preference turned on.
+- Animations interruptible; no content or control waits on decorative animation.
+
+**Imagery**
+- Text over imagery legible in every crop and theme, and while the image loads or fails.
+- Source and license recorded for every asset not supplied or created for the project.
 
 **Navigation and state**
 - Destructive actions confirmed or undoable.
 
 **Performance**
 - Very long lists stay responsive.
+- Loading of the main content, layout shift and long tasks measured on a throttled profile; unmeasured is Not verified.
 
 ### Platform conventions
 

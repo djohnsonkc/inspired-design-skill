@@ -15,6 +15,8 @@ None of the Reflex patterns is categorically forbidden. Where the brief explicit
 - Clickable non-interactive elements (Web: `div` or `span`) instead of a button or link; informational elements that look like buttons.
 - Inputs or icon-only buttons without an accessible name.
 - Layout that breaks at supported widths; text that cannot resize to 200% without loss (SC 1.4.4, Level AA); content that scrolls in two directions on a narrow viewport (Web: 320 CSS px), outside parts that need two-dimensional layout (SC 1.4.10, Level AA).
+- Content or controls that wait on decorative animation before they can be read or used.
+- Text unreadable over imagery in any crop or theme.
 - Auto-moving content that lasts more than 5 seconds with no way to pause, stop or hide it, unless the movement is essential (SC 2.2.2, Level A).
 - Invented facts presented as real: testimonials, customer logos, usage statistics, ratings.
 - Future features presented as available.
@@ -67,7 +69,9 @@ None of the Reflex patterns is categorically forbidden. Where the brief explicit
 - Inconsistent terms for the same thing across screens.
 
 ### Motion
-- Fade-and-slide-up on every section as it scrolls into view.
+- Fade-up reveal on every section as it scrolls into view.
+- Parallax or cinematic scroll used by default rather than for a story that needs it.
+- Replacing or hiding the native cursor.
 - Hover lift or scale on every card.
 - Bounce or elastic easing.
 - Web: `transition: all`.

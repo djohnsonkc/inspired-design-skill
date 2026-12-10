@@ -24,7 +24,7 @@ It is intended for web and application interfaces: pages, screens, flows, compon
    npx skills add https://github.com/djohnsonkc/inspired-design-skill
    ```
 
-   No skill support? Paste [the condensed instructions](docs/DESIGN-INSTRUCTIONS.md) into your tool's standing instructions instead.
+   The CLI asks which agents to install it for. No skill support? Paste [the condensed instructions](docs/DESIGN-INSTRUCTIONS.md) into your tool's standing instructions instead.
 
 2. Ask for interface work and name the skill:
 
@@ -141,10 +141,10 @@ Paste everything below the line in [DESIGN-INSTRUCTIONS.md](docs/DESIGN-INSTRUCT
 | --- | --- | --- |
 | Claude Code | Full skill | Verified |
 | Claude apps with skill upload | Full skill | Not tested |
-| OpenAI Codex | Full skill or condensed instructions | Not tested |
+| OpenAI Codex | Full skill (skills CLI) or condensed instructions | Experimental |
 | ChatGPT | Condensed instructions | Not tested |
-| Cursor | Condensed instructions | Not tested |
-| GitHub Copilot | Condensed instructions | Not tested |
+| Cursor | Full skill (skills CLI) or condensed instructions | Experimental |
+| GitHub Copilot | Full skill (skills CLI) or condensed instructions | Experimental |
 
 **Verified:** installation and representative behavior tested. **Experimental:** an integration method exists but is not sufficiently validated. **Not tested:** no testing yet. A status changes only with evidence from this project's own testing.
 

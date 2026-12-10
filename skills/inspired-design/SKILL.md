@@ -27,7 +27,7 @@ Read the brief and any project instructions. Identify the audience, environment,
 - **Refine**: improve something that exists without changing what it does.
 - **Audit**: read-only review. Do not edit unless asked.
 
-Use `templates/DESIGN-BRIEF.md`. If the person gave a filled brief, use it. If they gave a loose request, fill the brief yourself from what they said and what you can see in the project, mark guesses `(guess)`, and confirm in one short message before large work. Ask only questions whose answers would change the solution. A good brief names each audience and what it needs first, gives each surface one job, lists real content and awkward states, and has checkable acceptance criteria. Never import a design direction from anywhere except the user's brief and the project itself. If there is no brief, draft one from the request and the codebase, mark guesses, and say so.
+Use `templates/DESIGN-BRIEF.md`. If the person gave a filled brief, use it. If they gave a loose request, fill the brief yourself from what they said and what you can see in the project, mark guesses `(guess)`, and confirm in one short message before large work. For new Create work, that message also carries the three directions from step 4. Ask only questions whose answers would change the solution. A good brief names each audience and what it needs first, gives each surface one job, lists real content and awkward states, and has checkable acceptance criteria. Never import a design direction from anywhere except the user's brief and the project itself. If there is no brief, draft one from the request and the codebase, mark guesses, and say so.
 
 The fields that matter most: **the single most important job per surface**, **real content**, **what each reference should teach**, and **acceptance criteria**.
 
@@ -66,7 +66,7 @@ When the work involves layout, page structure or visual identity, read `referenc
 - Primary action and information hierarchy per surface.
 - Flows and the states each one needs.
 - Concept: before choosing palette, type or layout, derive one organizing idea from the purpose, audience, subject and desired experience. State how it shows in composition, typography, color, imagery, content and behavior. Inside a design system, express it through the system's own components and tokens.
-- Divergence, for a new product, page or flow only: sketch three concepts that differ in their organizing idea, not just color or type. At least one must not be the first obvious metaphor for the subject. Choose on merit against the brief; the familiar one may win when it serves people best. Record the choice, the runner-up and why. If the person asked for options, present the concepts instead of choosing.
+- Divergence, for a new product, page or flow only: sketch three concepts that differ in their organizing idea, not just color or type. Draw each from a different source, such as the subject's objects and materials, its people and rituals, its process over time, or its mechanism or data. At least one must not be the first obvious metaphor for the subject. Choose on fit to the brief's job, not on unfamiliarity; the familiar one may win. Record the choice, the runner-up and why. For new Create work with the person present, show the three as one-line directions with a recommendation in the step 1 confirmation, and proceed with the recommendation unless they choose another; this is part of that message, not an extra question. Unattended, choose and record. If the person asked for options, present the concepts instead of choosing.
 
 **Creative freedom**
 - Palette: the colors, each with a role, and why this palette suits the brief.
@@ -80,7 +80,7 @@ When the work involves layout, page structure or visual identity, read `referenc
 - Layout: one sentence of concept and a small ASCII wireframe.
 
 **Then, under every policy**
-- Ambition: Quiet, Balanced or Showpiece, from the brief. When the field is blank, infer it from the brief's own words (for example "quiet" or "launch") and say so; use Balanced only when the brief gives no signal. It sets how bold the signature moment is, never how finished the states are. Its avenues: composition and rhythm, expressive typography, color relationships and richness, imagery and illustration, content and storytelling, interaction craft, meaningful motion, remarkable task efficiency. Motion is one avenue, not the measure.
+- Ambition: Quiet, Balanced or Showpiece, from the brief. When the field is blank, infer it only from words about stakes or scale (for example quiet, minimal or understated for Quiet; launch, flagship or showcase for Showpiece) and state the inference. Personality words such as playful, bold, warm or serious set personality, never ambition. With no such signal, use Balanced. Ambition sets how far craft and the signature moment go, never how finished the states are or what gets built. Build the deliverable the brief names; put features beyond it in the hand-off as suggestions. Its avenues: composition and rhythm, expressive typography, color relationships and richness, imagery and illustration, content and storytelling, interaction craft, meaningful motion, remarkable task efficiency. Motion is one avenue, not the measure.
   - Quiet: finish lives in states, typography and detail. The signature moment may be still, or a small response to use.
   - Balanced: one signature moment people clearly notice, through motion, interaction or visual material, plus designed transitions for the main state changes.
   - Showpiece: the signature moment is the centerpiece, such as an orchestrated entrance, a scroll-driven or interactive sequence, or rich visual material (illustration, expressive type, depth, texture) where the brief supports it. The foundation and reduced motion still apply.
@@ -116,7 +116,7 @@ Read `references/quality-gate.md`.
 2. Mark each relevant gate dimension **Pass**, **Needs work** or **Not verified**, with evidence. No invented scores.
 3. Re-run the tell scan on what was built. Then check that each element earns its place: keep it if removing it would lose information, function, orientation or character the brief asks for; remove it otherwise.
 4. Fix material issues within scope and recheck.
-5. Hand off briefly: decisions traced to the brief, what was borrowed from each reference, assumptions, system gaps (if any), what was actually verified, and what was not. Never claim visual, functional or WCAG verification you did not perform. Compilation alone is not completion.
+5. Hand off briefly: decisions traced to the brief, what was borrowed from each reference, assumptions, system gaps (if any), suggestions beyond the named deliverable (if any), what was actually verified, and what was not. Never claim visual, functional or WCAG verification you did not perform. Compilation alone is not completion.
 
 ## Audit mode
 

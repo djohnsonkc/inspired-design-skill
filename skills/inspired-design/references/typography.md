@@ -9,6 +9,7 @@ Familiar, quiet type is right when it serves people. Choose by effect, never for
 Never depend on fonts that exist only on the machine doing the build; everyone else sees a fallback nobody designed.
 
 - When identity depends on a specific face, load an openly licensed font, or one the project already licenses, with the product (Web: self-hosted or embedded). Give it a fallback stack metric-matched across major platforms (Web: metric overrides on the fallback face) and a stated performance budget: files, weights, total size, and what shows while loading.
+- When a display face carries identity, choose fallbacks that keep its key quality, whether weight, width or style, and check them in a render.
 - Otherwise, use a cross-platform stack and check that the identity survives on each platform's fallback.
 - Verify by rendering with the loaded font and preferred faces unavailable. A platform fallback you could not render is Not verified.
 

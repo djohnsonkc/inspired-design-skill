@@ -26,7 +26,7 @@ Starred fields matter most. Leave optional sections blank and Claude will use re
 ## Feel (optional)
 - Personality as "X but not Y" pairs (three or four):
 - The one thing that should make it unmistakably this product:
-- Ambition (Balanced if blank). Avenues: composition and rhythm, expressive typography, color relationships and richness, imagery and illustration, content and storytelling, interaction craft, meaningful motion, remarkable task efficiency; motion is one avenue, not the measure.
+- Ambition (if blank, inferred only from words about stakes or scale, such as quiet or launch, never from personality words; Balanced with no such signal). It sets how far craft and the signature moment go, not what gets built. Avenues: composition and rhythm, expressive typography, color relationships and richness, imagery and illustration, content and storytelling, interaction craft, meaningful motion, remarkable task efficiency; motion is one avenue, not the measure.
   - Quiet: finish in states, typography and detail; the signature moment may be still.
   - Balanced: one signature moment people clearly notice, plus designed transitions for the main state changes.
   - Showpiece: the signature moment is the centerpiece (an orchestrated entrance, an interactive sequence, or rich visual material); foundation and reduced motion still apply.

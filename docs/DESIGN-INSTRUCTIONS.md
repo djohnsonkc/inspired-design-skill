@@ -1,6 +1,6 @@
 # Inspired Design: AI instructions
 
-A compact version of the inspired-design skill for AI tools where the skill is not installed. Paste everything below the line wherever your tool accepts standing instructions: project or custom assistant instructions, a repository-level agent instructions file, or the top of a conversation. Pair it with the brief template in `skills/inspired-design/templates/DESIGN-BRIEF.md`.
+A condensed alternative to the full inspired-design skill, for AI tools where the skill is not installed. It is not an equivalent: it lacks the reference files the skill loads on demand (composition, typography, craft rules, system fidelity, the full list of defaults and the detailed quality checks), has not been benchmarked, and may be less effective. Use the full skill where your tool supports it. Paste everything below the line wherever your tool accepts standing instructions: project or custom assistant instructions, a repository-level agent instructions file, or the top of a conversation. Pair it with the brief template in `skills/inspired-design/templates/DESIGN-BRIEF.md`.
 
 ---
 

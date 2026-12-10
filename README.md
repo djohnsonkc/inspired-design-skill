@@ -10,242 +10,154 @@ Because good design should be more than functional. It should be remarkable.
 
 ## About
 
-Inspired Design is an open-source AI design skill from Inspired Effect, LLC, created to bring greater design intelligence to AI-assisted product development.
+Inspired Design is an open-source AI design skill from Inspired Effect, LLC. It guides AI through a deliberate design process informed by the audience, purpose, context and desired experience, rather than predefined aesthetics or fashionable patterns.
 
-Rather than relying on predefined aesthetics, fashionable patterns, or generic design conventions, Inspired Design guides AI through a deliberate design process informed by the audience, purpose, context, and desired experience.
+It designs web and application interfaces: pages, screens, flows, components, prototypes and dashboards, new or existing. Native platforms are only partly covered; web-specific checks are labeled, and the AI applies each platform's own equivalent elsewhere.
 
-It works from a design brief, respects existing design systems, explores creative directions, and evaluates its own work against established UX and design principles before delivery.
+**Status: experimental.** Being benchmarked and refined.
 
-Inspired Design is intended to be platform-independent, with integration methods tailored to individual AI tools and environments.
+## Quick start
 
-**Status: Experimental.** Currently being benchmarked and refined.
+1. Install the skill (Windows, manual and other options are under [installation](#installation-and-platform-compatibility)):
 
-## Design Philosophy
+   ```bash
+   npx skills add https://github.com/djohnsonkc/inspired-design-skill
+   ```
 
-Exceptional design begins with understanding people, their needs, and the tasks they want to accomplish. Visual creativity should elevate that experience, never compromise it.
+   No skill support? Paste [the condensed instructions](docs/DESIGN-INSTRUCTIONS.md) into your tool's standing instructions instead.
 
-Inspired Design brings together three complementary disciplines:
+2. Ask for interface work and name the skill:
 
-### UX Foundations
+   ```
+   Use the inspired-design skill. Build a booking page for first-time clinic patients so they can pick a time without calling.
+   ```
 
-Establish an intuitive, accessible, and effective user experience through:
+For better results, fill in [the design brief template](skills/inspired-design/templates/DESIGN-BRIEF.md).
 
-- User-centered design
-- Information architecture
-- Visual and informational hierarchy
-- Clear navigation and wayfinding
-- Cognitive load reduction
-- Purposeful calls to action
-- Progressive disclosure
-- Interaction design
-- Accessibility and inclusive design
-- Responsive design
-- Consistency and predictability
-- Meaningful feedback and interaction states
+## Design philosophy
 
-### Design Intelligence
+> **Teach design judgment, not design taste.**
 
-Move beyond predictable design conventions through deliberate creative decisions:
+Inspired Design holds strong standards of quality and no recognizable house style. It is a design methodology for AI-assisted creation, not an aesthetic preset, and it is not tied to one AI provider.
 
-- Creative exploration and conceptual thinking
-- Art direction and visual storytelling
-- Composition, balance, and rhythm
-- Expressive typography
-- Purposeful color relationships
-- Meaningful imagery and illustration
-- Distinctive visual identity
-- Intentional motion and interaction
-- Design decisions informed by audience and context
+It brings together three disciplines. All three are essential, and none excuses a failure in another.
 
-The goal is not to impose a particular aesthetic, but to help AI determine which design choices best serve each unique experience.
+- **UX foundations.** Information hierarchy, clear navigation and wayfinding, reduced effort, progressive disclosure, complete interaction states, accessibility (WCAG 2.2 AA) and responsive layouts.
+- **Design intelligence.** A concept derived from the subject, composition and rhythm, expressive typography, purposeful color, imagery, and motion with a purpose.
+- **Thoughtful craftsmanship.** Fidelity to existing design systems, attention to detail, working behavior rather than its appearance, and honest reporting of what was and was not verified.
 
-### Thoughtful Craftsmanship
+How these show depends on the product, audience and context. A remarkable enterprise application and a remarkable marketing site look very different.
 
-Carry design intent through implementation and refinement:
+It challenges generic decoration and generic minimalism equally; both are defaults nobody questioned. Familiar patterns stay when they serve people. It never swaps one predictable convention for another.
 
-- Design system fidelity
-- Attention to visual detail
-- Functional and accessible interactions
-- Consistent component behavior
-- Responsive layouts
-- Complete interaction states
-- Visual and functional evaluation
-- Honest reporting of what has and has not been verified
+## How it works
 
-Creativity does not excuse poor usability. Visual polish does not excuse incomplete functionality. Each builds upon the other.
+The process scales to the job: every step for a new product, page or flow; a short version for a component; scope preserved for a small fix; read-only for an audit.
 
-## What Inspired Design Supports
+1. **Context and mode.** Work from a brief. For a loose request, the AI drafts the brief, marks its guesses and confirms before large work.
+2. **Design authority.** Inspect the existing project and decide how much freedom the design system allows (see [design systems](#design-systems)).
+3. **References.** Learn transferable principles from inspiration, never layouts, branding or copy. The AI says when it could not see a reference.
+4. **Plan, then check.** Hierarchy, flows and states first. Then one organizing concept; for new work, three directions that differ in concept, chosen on fit to the brief. Then ambition, a signature moment and theme. Any choice that would suit any product is justified or changed.
+5. **Build.** Semantic structure, real content, every relevant state, accessible interaction, and existing behavior preserved.
+6. **Evaluate and hand off.** Render and inspect where tools allow, fix within scope, and report what was verified.
 
-Inspired Design can guide AI-assisted design and development across a variety of digital experiences:
+### Ambition
 
-- Websites and landing pages
-- Web and mobile applications
-- Dashboards and data-rich interfaces
-- Product prototypes
-- Individual pages and screens
-- Components and design systems
-- User flows and interactions
-- Existing interface improvements
-- UX and visual design reviews
+Ambition sets how far craft and the signature moment go, never what gets built. The deliverable stays the one the brief names; anything beyond it is offered as a suggestion.
 
-## Design Modes
+| Level | What it means |
+| --- | --- |
+| **Quiet** | Finish lives in states, typography and detail. The signature moment may be still. |
+| **Balanced** | One signature moment people clearly notice, plus designed transitions for the main state changes. The default. |
+| **Showpiece** | The signature moment is the centerpiece, where the brief supports it. Accessibility and reduced motion still apply. |
 
-Inspired Design adapts its approach to the nature and scope of the work.
+When the brief leaves ambition blank, it is inferred only from words about stakes or scale, such as "quiet" or "launch", never from personality words, and the inference is stated.
+
+## Design modes
 
 | Mode | Purpose |
 | --- | --- |
-| **Create** | Establish a distinctive design direction for a new experience. |
-| **Extend** | Add functionality or interfaces while respecting an existing design system. |
-| **Refine** | Improve usability, visual quality, and craftsmanship without unnecessarily changing existing behavior. |
-| **Audit** | Evaluate an existing experience and identify opportunities for improvement without modifying it. |
+| **Create** | A new surface with no existing visual language to follow. |
+| **Extend** | Add to an existing product or design system. |
+| **Refine** | Improve something that exists without changing what it does. |
+| **Audit** | Review and report, without editing unless asked. |
 
-## How It Works
+## Design systems
 
-Inspired Design guides AI through a structured design process, scaled to the complexity of the task.
+Good design does not always mean something new. Inside an established product, consistency and familiarity are often worth more than a new direction.
 
-1. **Understand**  
-   Establish the audience, purpose, primary tasks, desired experience, and constraints.
+| Policy | Approach |
+| --- | --- |
+| **Strict** | Approved components and semantic tokens only; gaps are reported, not papered over. The default for an established system. |
+| **Controlled extension** | Follow the system and propose justified, labeled additions. |
+| **Creative freedom** | Define a coherent visual language for this audience and task, as reusable tokens. The default for new work. |
 
-2. **Establish design authority**  
-   Determine whether to follow an existing design system, extend it thoughtfully, or establish a new visual language.
+Product requirements, accessibility and design system constraints outrank aesthetic preferences.
 
-3. **Explore**  
-   Study relevant inspiration, identify transferable design principles, and explore meaningful creative directions.
+## Installation and platform compatibility
 
-4. **Plan**  
-   Establish information hierarchy, interaction flows, layout, typography, color, and visual direction before implementation.
+There are two integration methods, and they are not equivalent.
 
-5. **Build**  
-   Apply UX principles and thoughtful craftsmanship to create a functional, accessible, and cohesive experience.
+- **The full skill** (recommended): the complete process, plus reference files loaded on demand for composition, typography, craft, system fidelity, common defaults and the quality gate.
+- **The condensed instructions:** [one file](docs/DESIGN-INSTRUCTIONS.md) to paste into any tool's standing instructions. It is a condensed alternative that has not been benchmarked and may be less effective, because it lacks the reference files.
 
-6. **Evaluate and refine**  
-   Review the result against established quality criteria, identify unnecessary or generic design choices, and resolve issues within scope.
+### Full skill
 
-The process encourages AI to question its defaults, justify its decisions, and distinguish intentional design choices from habitual patterns.
-
-## Installation & Integration
-
-Inspired Design is intended for use with AI coding agents and assistants that support reusable skills or custom instructions.
-
-Integration methods vary by platform.
-
-### AI Coding Agents
-
-For environments that support the `skills` CLI, install directly from this repository:
+With the `skills` CLI:
 
 ```bash
 npx skills add https://github.com/djohnsonkc/inspired-design-skill
 ```
 
-### Manual Installation
+Or copy it into your agent's skills folder manually. These examples use Claude Code's location; check your platform's documentation for its own.
 
-Clone the repository:
+macOS and Linux:
 
 ```bash
 git clone https://github.com/djohnsonkc/inspired-design-skill
-```
-
-Copy the `skills/inspired-design` directory into the appropriate skills directory for your AI coding agent.
-
-For example, with Claude Code on macOS or Linux:
-
-```bash
 mkdir -p ~/.claude/skills
 cp -r inspired-design-skill/skills/inspired-design ~/.claude/skills/
 ```
 
-Consult your AI platform's documentation for its supported skill format, installation location, and configuration requirements.
+Windows (PowerShell):
 
-### AI Applications
+```powershell
+git clone https://github.com/djohnsonkc/inspired-design-skill
+New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
+Copy-Item -Recurse inspired-design-skill\skills\inspired-design "$HOME\.claude\skills\"
+```
 
-For AI applications that support custom skill uploads, download `inspired-design-skill.zip` from the latest release, when available, and follow the application's installation instructions.
+For AI apps that accept skill uploads, a release zip is planned but not yet published.
 
-Custom skill availability may depend on your platform, account, or organization settings.
+### Condensed instructions
 
-### Direct Instructions
+Paste everything below the line in [DESIGN-INSTRUCTIONS.md](docs/DESIGN-INSTRUCTIONS.md) into project or custom assistant instructions, a repository-level agent instructions file, or the start of a conversation.
 
-Inspired Design can also be used without installing a skill.
+### Compatibility
 
-Copy the contents of the [design instructions](docs/DESIGN-INSTRUCTIONS.md) into a supported environment, such as:
+| Platform | Method | Status |
+| --- | --- | --- |
+| Claude Code | Full skill | Verified |
+| Claude apps with skill upload | Full skill | Not tested |
+| OpenAI Codex | Full skill or condensed instructions | Not tested |
+| ChatGPT | Condensed instructions | Not tested |
+| Cursor | Condensed instructions | Not tested |
+| GitHub Copilot | Condensed instructions | Not tested |
 
-- AI project instructions
-- Custom assistant instructions
-- Repository-level agent instructions
-- The beginning of an AI conversation
+**Verified:** installation and representative behavior tested. **Experimental:** an integration method exists but is not sufficiently validated. **Not tested:** no testing yet. A status changes only with evidence from this project's own testing.
 
-These instructions provide a condensed version of the Inspired Design methodology.
+## Quality and verification
 
-### Platform Compatibility
+Before hand-off, the AI checks its work in a fixed order, and a later group never excuses a failure in an earlier one:
 
-Inspired Design's core design principles are not tied to a particular AI model or provider.
+1. **Foundation:** purpose, hierarchy, composition, affordance, workflow, accessibility, responsiveness, content and engineering.
+2. **Identity:** design system fidelity and distinctiveness.
+3. **Polish:** craft.
 
-Platform-specific installation, skill discovery, reference loading, and verification capabilities may vary. Compatibility with additional AI environments will be documented as it is evaluated.
+Where tools allow, it renders the real interface at the widths and themes that matter and judges the image, not the code. Each check is reported as **Pass**, **Needs work** or **Not verified**, with evidence. It never claims verification it did not perform, and code that compiles is not treated as finished.
 
-## Using Inspired Design
+## Credits and license
 
-Describe what you want to create, extend, refine, or evaluate as you normally would.
+Created by Dywayne Johnson (Inspired Effect, LLC) in collaboration with Claude (Anthropic) and ChatGPT (OpenAI). It draws on established UX principles and public design resources listed in [SOURCES.md](docs/SOURCES.md), used as references for learning, not templates to reproduce.
 
-For more intentional results, use the provided [design brief template](skills/inspired-design/templates/DESIGN-BRIEF.md) to communicate:
-
-- Who the experience is for
-- What users need to accomplish
-- Why the experience matters
-- How the experience should feel
-- Existing design systems and constraints
-- Creative inspiration and references
-- Desired outcomes and acceptance criteria
-
-Inspired Design uses this context to guide its design decisions rather than applying a predetermined visual style.
-
-You do not need to be a designer to use Inspired Design. The skill helps translate your ideas, requirements, and preferences into a more deliberate design direction.
-
-## Design Systems
-
-Inspired Design recognizes that exceptional design does not always mean creating something new.
-
-When working within an established product, consistency, familiarity, and system fidelity may be more valuable than introducing a new visual direction.
-
-Inspired Design supports three levels of design freedom:
-
-| Policy | Approach |
-| --- | --- |
-| **Strict** | Work within approved components, patterns, and design tokens. |
-| **Controlled Extension** | Respect the existing system while proposing justified additions. |
-| **Creative Freedom** | Establish a cohesive visual language informed by the audience, purpose, and desired experience. |
-
-Existing product requirements, accessibility standards, and design system constraints take precedence over aesthetic preferences.
-
-## Quality and Verification
-
-Inspired Design encourages AI to evaluate its work beyond whether the code compiles or the interface appears visually attractive.
-
-Evaluation considers:
-
-- Purpose and usability
-- Information hierarchy and composition
-- Interaction and workflow
-- Accessibility
-- Responsiveness
-- Content clarity and accuracy
-- Functional implementation
-- Design system fidelity
-- Visual distinctiveness
-- Craftsmanship
-
-Where the necessary tools are available, AI is instructed to render and inspect the actual experience, perform relevant checks, and refine the result.
-
-Evaluation outcomes are reported as **Pass**, **Needs work**, or **Not verified**, supported by available evidence.
-
-Inspired Design does not assume that a design is successful simply because it has been generated.
-
-## Credits
-
-Created by Dywayne Johnson (Inspired Effect, LLC) in collaboration with Claude (Anthropic) and ChatGPT (OpenAI).
-
-Inspired Design draws upon established UX principles, design practices, and publicly available design resources documented in [SOURCES.md](docs/SOURCES.md).
-
-Third-party resources serve as references for learning and inspiration, not as templates to reproduce.
-
-## License
-
-Inspired Design is open source and available under the [MIT License](LICENSE).
+Open source under the [MIT License](LICENSE).

@@ -25,6 +25,7 @@ None of the Reflex patterns is categorically forbidden. Where the brief explicit
 - Only the happy path: no empty, loading, error or overflow state for a data view or flow.
 - Overlays with no clear exit, or focus that does not fit the pattern: a modal dialog that does not move focus in, contain it, close with Escape and return it; a non-modal popover, menu or drawer that traps focus or does not close predictably.
 - Long strings, missing values or very large numbers that break the layout.
+- Fonts that exist only on the machine doing the build: an identity face not loaded with the product, so everyone else sees a fallback nobody checked.
 
 ## Reflex (justify or change)
 

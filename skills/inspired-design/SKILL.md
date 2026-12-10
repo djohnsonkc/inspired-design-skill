@@ -60,7 +60,7 @@ If other design skills are installed, choose one lead and at most two supporting
 
 For substantial work, show a plan that fits on one screen before writing code. Plan how it works before how it looks.
 
-When the work involves layout, page structure or visual identity, read `references/composition.md`, under any policy. System fidelity still governs what may be applied.
+When the work involves layout, page structure or visual identity, read `references/composition.md` and `references/typography.md`, under any policy. System fidelity still governs what may be applied.
 
 **First, under every policy**
 - Primary action and information hierarchy per surface.

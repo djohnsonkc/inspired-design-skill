@@ -55,6 +55,9 @@ Use these when a dimension needs a closer look, or for an audit. They come in th
 **Layout**
 - At every width, sections share content widths and edges unless a break is deliberate.
 
+**Type**
+- No font exists only on the build machine. An identity face is openly licensed or already licensed by the project and loaded with the product (Web: self-hosted or embedded), with a fallback stack metric-matched across major platforms and a stated performance budget; otherwise a cross-platform stack, with the identity checked on each platform's fallback. Fallbacks you could not render are Not verified.
+
 **Motion**
 - Auto-moving content that lasts more than 5 seconds can be paused, stopped or hidden, unless the movement is essential (SC 2.2.2, Level A).
 - Reduced-motion preference respected (strongly recommended; SC 2.3.3 is Level AAA). Animations interruptible.

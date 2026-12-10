@@ -2,10 +2,7 @@
 
 How to decide what moves and responds, so behavior carries the concept instead of decorating it. Use it to diagnose and find alternatives, not as effects to copy. Under Strict or Controlled extension, `system-fidelity.md` decides what may be applied, and the system's motion tokens set timing.
 
-When the brief does not ask for a cinematic or immersive experience, stillness is a valid answer. Motion is one avenue of creative excellence, not its measure; more is never better, and spectacle never makes up for weak usability.
-
-## When the brief asks for cinematic or immersive
-An explicit request is a commitment, not a license to stay still. Deliver at least one genuinely choreographed sequence that carries the concept: a scroll-driven scene, a staged transition or an interactive spatial moment, chosen from the sections below by what the concept needs. A fade-in or a hover effect does not meet it. State its performance budget in the plan and build its reduced-motion version. Every guard still holds: content and controls never wait on it, scrolling is never hijacked, and it never replaces a clear path through the task.
+Stillness is a valid answer. Motion is one avenue of creative excellence, not its measure; more is never better, and spectacle never makes up for weak usability.
 
 ## Motion as a design language
 

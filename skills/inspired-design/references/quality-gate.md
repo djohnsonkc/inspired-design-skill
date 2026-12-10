@@ -1,6 +1,6 @@
 # Quality gate
 
-Mark each relevant dimension **Pass**, **Needs work** or **Not verified**, with evidence (what you rendered, ran or read), and say briefly why any dimension does not apply. Do not invent numerical scores. When an automated accessibility checker can be run, run it on the rendered interface and fix violations before hand-off; report what it found, what was fixed and any that remain. Do not claim WCAG conformance from automated checks alone. Mark motion, scroll and interaction Not verified when only static screenshots were inspected.
+Mark each relevant dimension **Pass**, **Needs work** or **Not verified**, with evidence (what you rendered, ran or read), and say briefly why any dimension does not apply. Do not invent numerical scores. Do not claim WCAG conformance from automated checks alone. Mark motion, scroll and interaction Not verified when only static screenshots were inspected.
 
 Check in this order: foundation, then identity, then polish. A strong result in a later group never excuses a failure in an earlier one.
 

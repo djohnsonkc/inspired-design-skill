@@ -10,7 +10,7 @@ Because good design should be more than functional. It should be remarkable.
 
 ## About
 
-A Claude skill from Inspired Effect, LLC for interface design that doesn't look AI-generated. It works from a short brief, follows your design system when you have one, and checks its own work before handing it over.
+An open-source AI design skill from Inspired Effect, LLC. It works from a short brief, respects existing design systems, explores creative directions, and evaluates its own work against established UX and design principles before delivery.
 
 **Status: experimental.** Being benchmarked now; expect changes.
 

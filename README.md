@@ -1,4 +1,14 @@
-# inspired-design-skill
+# Inspired Design
+
+**Grounded in UX. Elevated by design intelligence.**
+
+An AI design skill that combines foundational UX principles with creative direction, design judgment, and thoughtful craftsmanship to elevate digital experiences beyond the ordinary.
+
+Built to help AI create experiences that are intuitive, distinctive, intentional, and visually compelling.
+
+Because good design should be more than functional. It should be remarkable.
+
+## About
 
 A Claude skill from Inspired Effect, LLC for interface design that doesn't look AI-generated. It works from a short brief, follows your design system when you have one, and checks its own work before handing it over.
 

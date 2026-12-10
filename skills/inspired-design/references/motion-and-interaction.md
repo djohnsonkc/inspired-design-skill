@@ -45,7 +45,7 @@ Intensity vocabulary, for describing a direction, never a brief field: Functiona
 - **Helps:** manipulating objects, configuring, exploring data, playful briefs.
 - **Hurts:** essentials discoverable only by accident or by play; pointer-only experiences.
 - **Alternatives:** direct manipulation; conventional controls; both, with the conventional route always present.
-- **Execution:** dragging and gestures have a single-pointer alternative and a visible control. Hover effects are mirrored for keyboard focus and touch, and nothing essential lives only in hover. Never replace or hide the native cursor. Playful discovery is a bonus layer, never the only path to essentials.
+- **Execution:** dragging and gestures have a single-pointer alternative and a visible control (SC 2.5.1 Pointer Gestures, Level A; SC 2.5.7 Dragging Movements, Level AA). Hover effects are mirrored for keyboard focus and touch, and nothing essential lives only in hover. Never replace or hide the native cursor. Playful discovery is a bonus layer, never the only path to essentials.
 - **Verify:** complete the main task by keyboard alone, by touch alone, and with one pointer and no gestures.
 
 ## Immersive and 3D

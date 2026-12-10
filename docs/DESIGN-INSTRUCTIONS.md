@@ -1,6 +1,6 @@
-# Claude instructions: inspired-design
+# Inspired Design: AI instructions
 
-Paste everything below the line into a Claude Project's instructions, a CLAUDE.md file, or the top of a conversation. It is a compact version of the inspired-design skill for people who have not installed it. Pair it with the brief template in `skills/inspired-design/templates/DESIGN-BRIEF.md`.
+A compact version of the inspired-design skill for AI tools where the skill is not installed. Paste everything below the line wherever your tool accepts standing instructions: project or custom assistant instructions, a repository-level agent instructions file, or the top of a conversation. Pair it with the brief template in `skills/inspired-design/templates/DESIGN-BRIEF.md`.
 
 ---
 

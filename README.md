@@ -166,7 +166,7 @@ Custom skill availability may depend on your platform, account, or organization 
 
 Inspired Design can also be used without installing a skill.
 
-Copy the contents of the [design instructions](docs/CLAUDE-INSTRUCTIONS.md) into a supported environment, such as:
+Copy the contents of the [design instructions](docs/DESIGN-INSTRUCTIONS.md) into a supported environment, such as:
 
 - AI project instructions
 - Custom assistant instructions

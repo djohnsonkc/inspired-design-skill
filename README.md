@@ -98,7 +98,7 @@ Product requirements, accessibility and design system constraints outrank aesthe
 
 There are two integration methods, and they are not equivalent.
 
-The `main` branch is the working branch and may include changes still being benchmarked. Once release tags exist, install from the latest tag.
+Main always holds the latest benchmarked version.
 
 - **The full skill** (recommended): the complete process, plus reference files loaded on demand for composition, typography, craft, system fidelity, common defaults and the quality gate.
 - **The condensed instructions:** [one file](docs/DESIGN-INSTRUCTIONS.md) to paste into any tool's standing instructions. It is a condensed alternative that has not been benchmarked and may be less effective, because it lacks the reference files.

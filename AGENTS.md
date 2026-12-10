@@ -71,7 +71,6 @@ Design quality is judged visually, so verify by building, not by reading.
 
 **How to benchmark.**
 
-
 - **Three comparison groups:** no skill, the previous version, and the candidate.
 - **Frozen commits.** Pin each version to a commit and benchmark against the pin, never a moving branch.
 - **Never run benchmark builds inside this repo.** Its agent instructions would load into every build. Use a separate folder with a clone pinned to the commit under test.
@@ -85,11 +84,11 @@ Design quality is judged visually, so verify by building, not by reading.
 
 Benchmark briefs and results are kept outside this repository.
 
+Skill changes are committed locally and benchmarked from the local repo. Only accepted changes are pushed to main. Documentation-only changes can be pushed after an accuracy check.
+
 **Acceptance.** A candidate is accepted when it improves on the previous version without regressing anything. A clear gain in integrity, accessibility, portability or efficiency qualifies even when visual quality is unchanged. If it improves nothing, the change probably doesn't belong.
 
 ## Packaging a release
-
-Each benchmarked version that is accepted gets a semantic version tag (for example `v0.3.0`), and the README points users at the latest tag. `main` is the working branch.
 
 ```bash
 cd skills && zip -r ../inspired-design-skill.zip inspired-design && cd ..

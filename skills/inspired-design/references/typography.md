@@ -2,7 +2,7 @@
 
 How to choose and set type so it carries hierarchy, voice and content. Use it to diagnose and find alternatives, not as faces or scales to copy. Under Strict or Controlled extension, `system-fidelity.md` decides what may be applied.
 
-Familiar, quiet type is right when it serves people. Choose by effect, never for novelty.
+Familiar, quiet type is right when it serves people. Choose by effect, never for novelty. Type choices follow the concept and the plan's dimensions; reusing the same few families across unrelated projects is a habit to question.
 
 ## Font sourcing (requirement)
 

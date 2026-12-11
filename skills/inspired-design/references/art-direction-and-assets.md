@@ -45,6 +45,8 @@ In this order:
 
 Never imply that real products, brands or people belong to a fictional one. Never stand in for photography with weak illustration. When the brief needs photography and none is available, say so, and use clearly labeled art-directed placeholders that describe subject, crop and light at the final aspect ratio, so real assets drop in without layout changes.
 
+Captions, credits and other facts about assets (dates, names, places, attributions, specifications) come from supplied sources. When written from memory, mark them unverified in the hand-off or leave them out; never present them as checked.
+
 ## Media craft
 - Serve sizes that fit each layout and pixel density, in modern formats with a fallback (Web: `srcset` and `sizes`; `picture` for art-directed crops).
 - Set dimensions or aspect ratio so nothing shifts on load.

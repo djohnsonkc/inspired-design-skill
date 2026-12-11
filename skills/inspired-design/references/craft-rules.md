@@ -50,7 +50,7 @@ This file has three layers:
 - Motion answering a user action (open, expand, confirm, reorder, drag) is welcome.
 - Convention (practitioner guidance): about 150 to 250ms with ease-out, for small UI state transitions only. Larger movements need their own timing.
 - Keep motion interruptible.
-- Requirement (WCAG 2.2 SC 2.2.2 Pause, Stop, Hide, Level A): content that moves, blinks or scrolls, starts automatically, lasts more than 5 seconds and is shown alongside other content needs a way to pause, stop or hide it, unless the movement is essential.
+- Requirement (WCAG 2.2 SC 2.2.2 Pause, Stop, Hide, Level A): content that moves, blinks or scrolls, starts automatically, lasts more than 5 seconds and is shown alongside other content needs a way to pause, stop or hide it, unless the movement is essential. Auto-updating content shown alongside other content (live feeds, tickers, auto-refreshing lists) needs a way to pause, stop or hide the updates themselves, or to control how often they come, unless the updates are essential; this holds whatever their duration, not only for flashing or animation.
 - Strongly recommended, not an AA requirement (WCAG 2.2 SC 2.3.3 Animation from Interactions is Level AAA): honor the user's reduced-motion preference, and let people turn off motion triggered by their interactions unless it is essential. Motion that can trigger vestibular problems should be avoidable.
 
 ### States
@@ -60,7 +60,6 @@ This file has three layers:
 - Keep submit enabled until the request starts; then show progress.
 
 ### Copy
-- Use the brief's real content. Clearly label representative data as such.
 - Headings communicate the idea; supporting copy adds information rather than repeating it.
 - Name things the way users would, not the way the system stores them. Explain unfamiliar terms where they appear.
 - Buttons say exactly what happens ("Save draft"); confirmations reuse the verb ("Draft saved").
@@ -72,6 +71,7 @@ This file has three layers:
 - Requirement (WCAG 2.2 SC 1.4.11 Non-text Contrast, Level AA): UI component boundaries, their states and meaningful graphics at least 3:1 against adjacent colors, except inactive components and components whose appearance is determined by the user agent.
 - Everything keyboard operable, visible focus, logical order.
 - Real buttons and links, headings in order, labels on inputs, alt text on meaningful images.
+- Requirement (WCAG 2.2 SC 2.5.3 Label in Name, Level A): a control's accessible name contains its visible label text, so people who speak the visible label can operate it. The label's words appear in the name as whole words, and the name starts with them. Abbreviations do not count: a button showing "Ack" needs a name starting "Ack", or a visible label "Acknowledge".
 - Overlays follow their pattern. Modal dialogs move focus in, contain it, close with Escape and return focus on close. Non-modal popovers, menus and drawers do not trap focus, close predictably and return focus where people expect.
 - Responsive at the widths the surface actually supports; no sideways scroll.
 - Long strings and large numbers do not break layout.
@@ -110,10 +110,11 @@ This file has three layers:
 - **Skeletons.** A placeholder shaped like the final layout suits longer waits where the layout is known, and should hand over to the content without a jump. For short waits, show nothing.
 - **Spatial continuity.** When a panel, menu or detail view belongs to the element that opened it, opening from and closing back to that element helps people keep their place. When the relationship is not spatial, a fade or an immediate change is clearer.
 - **Timing with roles.** Name durations by role (feedback, transition, entrance) and reuse them. Under a system, use its motion tokens.
-- **Reduced motion keeps the meaning.** Replace movement with a crossfade or an instant change; keep the feedback itself.
+- **Reduced motion keeps the meaning.** Replace movement with a crossfade, a still keyframe or an instant change; keep the feedback itself. Scroll stories become readable static sequences; 3D becomes a still with controls.
 
 ### Code
 
 - Web: animate `transform` and `opacity`; list transition properties explicitly.
-- Web: images have width and height; no layout shift on load.
+- Web: images have width and height, and below-the-fold images lazy-load; no layout shift on load.
+- Web: critical fonts preloaded with `font-display: swap`.
 - Web: truncating flex children get `min-width: 0`.

@@ -13,8 +13,8 @@ Inside a design system, distinctiveness comes from composition, hierarchy, densi
 3. **Semantic tokens only.** Color, spacing, radius, shadow and type come from the system's tokens. No raw hex, no off-scale values, no new font families.
 
 4. **Policy.**
-   - **Strict**: existing components and tokens only. If something is impossible, stop and report the gap instead of improvising.
-   - **Controlled extension**: new patterns allowed when composed from existing primitives and tokens. Label each as NEW, say whether it belongs in the shared library or is local to this screen, and note any migration needed.
+   - **Strict**: existing components and tokens only; no new dependencies, tokens or replacement components without approval. Compose existing primitives. If something is impossible, stop and report the gap instead of improvising.
+   - **Controlled extension**: new patterns allowed when composed from existing primitives and tokens. Label each as NEW, justify it, say whether it belongs in the shared library or is local to this screen, and note reuse and any migration needed.
    - Never introduce a competing component library or visual system without explicit approval.
 
 5. **Consolidate carefully.** If you find inconsistencies in the system, note them. Consolidate only within scope and only when the change is clearly safe.
@@ -27,8 +27,7 @@ Inside a design system, distinctiveness comes from composition, hierarchy, densi
 
 These principles apply whatever the system is built with: utility classes, CSS variables, CSS-in-JS, preprocessors or a native platform.
 
-- Learn the system from its own sources: token or theme definitions, the component library's exports and docs, and configuration files. Never assume a framework's defaults.
-- Use the system's semantic tokens, never raw values or a framework's built-in palette, unless the system itself does that.
+- Rules 1 to 3 hold in any stack: learn the system from its own sources (including configuration files), never a framework's defaults or built-in palette unless the system itself uses them.
 - Import from the project's own component library. Never generate or install a parallel copy.
 - Change appearance through the component's own variant or theming mechanism, not one-off overrides.
 - Compose styles with the same utilities and patterns existing components use.

@@ -62,9 +62,7 @@ Intensity vocabulary, for describing a direction, never a brief field: Functiona
 ## Performance
 - Animate properties the platform can composite cheaply (Web: `transform` and `opacity`) and stay within the frame budget of target devices.
 - Pause work that is off screen, in a hidden tab or otherwise not visible.
-- Measure loading of the main content, layout shift and long tasks on a throttled profile (Web: the browser's performance tools and field metrics). Unmeasured is Not verified.
+- Measure as `quality-gate.md` requires (Web: the browser's performance tools and field metrics).
 
 ## Reduced motion
-- Keep the meaning: replace movement with a crossfade, a still keyframe or an instant change, and keep the feedback. Scroll stories become readable static sequences; 3D becomes a still with controls.
-- Auto-moving content lasting more than five seconds needs a pause control, whatever the preference (SC 2.2.2, Level A).
-- Verify with the preference turned on (Web: `prefers-reduced-motion`), not by reading code.
+Reduced motion keeps the meaning, and moving or auto-updating content can be paused whatever the preference; both rules are in `craft-rules.md`, and verification in `quality-gate.md`.

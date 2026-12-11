@@ -10,14 +10,14 @@ None of the Reflex patterns is categorically forbidden. Where the brief explicit
 
 ## Floor (never ships)
 
-- Text below 4.5:1 or large text below 3:1 (SC 1.4.3, Level AA); UI boundaries, states or meaningful graphics below 3:1, except inactive components and components whose appearance is determined by the user agent (SC 1.4.11, Level AA). Small bold text is not large text.
+- Text, UI boundaries, states or meaningful graphics below the contrast minimums in `craft-rules.md` (SC 1.4.3, 1.4.11).
 - No visible keyboard focus, or outlines removed with no replacement.
 - Clickable non-interactive elements (Web: `div` or `span`) instead of a button or link; informational elements that look like buttons.
-- Inputs or icon-only buttons without an accessible name.
-- Layout that breaks at supported widths; text that cannot resize to 200% without loss (SC 1.4.4, Level AA); content that scrolls in two directions on a narrow viewport (Web: 320 CSS px), outside parts that need two-dimensional layout (SC 1.4.10, Level AA).
+- Inputs or icon-only buttons without an accessible name; a name that does not contain the visible label (SC 2.5.3).
+- Layout that breaks at supported widths, fails text resize or fails reflow (SC 1.4.4, 1.4.10; `craft-rules.md`).
 - Content or controls that wait on decorative animation before they can be read or used.
 - Text unreadable over imagery in any crop or theme.
-- Auto-moving content that lasts more than 5 seconds with no way to pause, stop or hide it, unless the movement is essential (SC 2.2.2, Level A).
+- Moving content, or a live feed, ticker or auto-refreshing list, with no way to pause it as `craft-rules.md` requires (SC 2.2.2).
 - Invented facts presented as real: testimonials, customer logos, usage statistics, ratings.
 - Future features presented as available.
 - A form that shows success without doing anything.
@@ -25,9 +25,9 @@ None of the Reflex patterns is categorically forbidden. Where the brief explicit
 - An action with no feedback while it runs or when it fails.
 - The same action styled two different ways.
 - Only the happy path: no empty, loading, error or overflow state for a data view or flow.
-- Overlays with no clear exit, or focus that does not fit the pattern: a modal dialog that does not move focus in, contain it, close with Escape and return it; a non-modal popover, menu or drawer that traps focus or does not close predictably.
+- Overlays with no clear exit, or focus that breaks the overlay pattern in `craft-rules.md`.
 - Long strings, missing values or very large numbers that break the layout.
-- Fonts that exist only on the machine doing the build: an identity face not loaded with the product, so everyone else sees a fallback nobody checked.
+- Fonts that exist only on the machine doing the build (`typography.md`).
 
 ## Reflex (justify or change)
 

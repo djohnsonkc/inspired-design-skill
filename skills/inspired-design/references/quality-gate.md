@@ -1,6 +1,6 @@
 # Quality gate
 
-Mark each relevant dimension **Pass**, **Needs work** or **Not verified**, with evidence (what you rendered, ran or read), and say briefly why any dimension does not apply. Do not invent numerical scores. When an automated accessibility checker can be run, run it on the rendered interface and fix violations before hand-off; report what it found, what was fixed and any that remain. Do not claim WCAG conformance from automated checks alone. Mark motion, scroll and interaction Not verified when only static screenshots were inspected.
+Mark each relevant dimension **Pass**, **Needs work** or **Not verified**, with evidence (what you rendered, ran or read), and say briefly why any dimension does not apply. No numerical scores. When an automated accessibility checker can be run, run it on the rendered interface and fix violations before hand-off; report what it found, what was fixed and any that remain. Enable its label-in-name rule, which some tools treat as experimental and skip by default; otherwise check SC 2.5.3 by hand. Do not claim WCAG conformance from automated checks alone. Mark motion, scroll and interaction Not verified when only static screenshots were inspected.
 
 Check in this order: foundation, then identity, then polish. A strong result in a later group never excuses a failure in an earlier one.
 
@@ -9,12 +9,12 @@ Check in this order: foundation, then identity, then polish. A strong result in 
 | **Foundation** | |
 | Purpose | The purpose, key information and next step are apparent at a glance on each surface, without reading everything; content supports the decision being made. |
 | Hierarchy | Type, spacing, contrast, alignment and density communicate importance; the squint test works. |
-| Composition | Layout fits the content; sections share widths and edges unless a break is deliberate; every container and decoration earns its place through information, function or character. |
+| Composition | Layout fits the content; at every width, sections share widths and edges unless a break is deliberate; every container and decoration earns its place. |
 | Affordance | Interactive and informational elements are distinguishable; nothing informational looks clickable; the same action looks the same everywhere. |
 | Workflow | People can tell where they are and get back; actions, feedback, recovery and all relevant states work; the interface does not make people do work the system could do. |
-| Accessibility | Keyboard, focus visibility and order, names and labels, contrast (SC 1.4.3 and 1.4.11, AA; for SC 1.4.11, except inactive components and components whose appearance is determined by the user agent), text resize to 200% (SC 1.4.4, AA), reflow (Web: 320 CSS px; SC 1.4.10, AA), target size (SC 2.5.8, AA), auto-moving content (SC 2.2.2, A); WCAG 2.2 AA unless the project says otherwise. Reduced motion honored as strongly recommended practice (AAA). |
+| Accessibility | The requirements in `craft-rules.md` hold: keyboard, focus visibility and order, names and labels including label in name (SC 2.5.3), contrast (SC 1.4.3, 1.4.11), resize (SC 1.4.4), reflow (SC 1.4.10), target size (SC 2.5.8), moving and auto-updating content (SC 2.2.2), overlay focus; WCAG 2.2 AA unless the project says otherwise. Reduced motion honored (strongly recommended, AAA). |
 | Responsiveness | Relevant widths, overflow, touch targets and supported themes inspected; narrow layouts recomposed, not shrunk. |
-| Content | Real or clearly labeled content; no invented claims; facts beyond the brief and supplied sources (dates, names, places, attributions, specifications) checked against those sources, marked unverified in the hand-off, or left out; current vs future features distinguished; consistent terms. |
+| Content | Real or clearly labeled content and fact discipline as in SKILL.md step 5; current vs future features distinguished; consistent terms. |
 | Engineering | Existing behavior preserved; relevant build and tests run; no unnecessary dependencies. |
 | **Identity** | |
 | System fidelity | Approved components, semantic tokens and conventions are reused; gaps are reported, not papered over. |
@@ -30,17 +30,12 @@ Use these when a dimension needs a closer look, or for an audit. They come in th
 
 ### Universal
 
-**Accessibility and semantics**
-- Buttons for actions, links for navigation.
-- Every input and icon-only button has an accessible name; labels are clickable.
-- Headings in order.
-- Meaningful images have alt text; decorative images and icons are hidden from assistive tech.
+**Accessibility and semantics** (requirements in `craft-rules.md`)
+- Buttons for actions, links for navigation; labels are clickable.
+- Each visible label appears at the start of its control's accessible name.
+- Decorative images and icons are hidden from assistive tech.
 - Async updates (toasts, validation) announced politely.
-
-**Focus**
-- Visible focus on everything interactive.
-- Sticky headers, footers and overlays never cover the focused element.
-- Modal dialogs move focus in, contain it, close with Escape and return focus on close. Non-modal popovers, menus and drawers do not trap focus, close predictably and return focus where people expect.
+- Sticky headers, footers and overlays never cover the focused element; open and close each overlay by keyboard.
 
 **Forms**
 - Pasting never blocked.
@@ -48,23 +43,18 @@ Use these when a dimension needs a closer look, or for an audit. They come in th
 - Warn before leaving with unsaved changes.
 
 **Content robustness**
-- Long text truncates, clamps or wraps on purpose.
-- Empty, loading and error states render real UI.
-- Works with short, average and very long content.
-
-**Layout**
-- At every width, sections share content widths and edges unless a break is deliberate.
+- Test with short, average and very long content and with empty, loading and error data; each renders real UI, and long text truncates, clamps or wraps on purpose.
 
 **Type**
-- No font exists only on the build machine. An identity face is openly licensed or already licensed by the project and loaded with the product (Web: self-hosted or embedded), with a fallback stack metric-matched across major platforms and a stated performance budget; otherwise a cross-platform stack, with the identity checked on each platform's fallback. Fallbacks you could not render are Not verified.
+- Font sourcing verified as `typography.md` requires.
 
 **Motion**
-- Auto-moving content that lasts more than 5 seconds can be paused, stopped or hidden, unless the movement is essential (SC 2.2.2, Level A).
-- Reduced-motion preference respected (strongly recommended; SC 2.3.3 is Level AAA), verified with the preference turned on.
-- Animations interruptible; no content or control waits on decorative animation.
+- Moving and auto-updating content can be paused as `craft-rules.md` requires; for a live feed, ticker or auto-refreshing list, check that the updates themselves stop.
+- Reduced motion verified with the preference turned on (Web: `prefers-reduced-motion`), not by reading code.
+- Animations interruptible.
 
 **Imagery**
-- Text over imagery legible in every crop and theme, and while the image loads or fails.
+- Text over imagery stays legible while the image loads or fails, as well as in every crop and theme.
 - Source and license recorded for every asset not supplied or created for the project.
 
 **Navigation and state**
@@ -76,19 +66,18 @@ Use these when a dimension needs a closer look, or for an audit. They come in th
 
 ### Platform conventions
 
-- Web: skip link on full pages; anchored headings not hidden under sticky headers.
-- Web: focus styles use `:focus-visible`.
+- Web: the platform conventions in `craft-rules.md` hold; anchored headings not hidden under sticky headers.
 - Web: inputs have the correct `type`, `inputmode`, `autocomplete` and `name`.
 - Web: filters, tabs, pagination and open panels reflected in the URL where practical.
 - Web: real anchors so modifier-click and middle-click work.
 
 ### Implementation techniques
 
-- Web: only `transform` and `opacity` animated; no `transition: all`.
-- Web: images sized; below-the-fold images lazy-load.
-- Web: critical fonts preloaded with `font-display: swap`.
+- Web: the Code techniques in `craft-rules.md` are in place.
 
 ## Report format
+
+The hand-off covers decisions traced to the brief, what was borrowed from each reference, assumptions, system gaps (if any), suggestions beyond the named deliverable (if any), unverified facts (if any), what was actually verified, and what was not.
 
 ```
 Quality gate
@@ -101,3 +90,7 @@ Not verified: [what was not, and why]
 Assumptions: [list]
 System gaps: [list, if any]
 ```
+
+## Audit punch list
+
+Order items by: (1) blocks the main task, (2) accessibility and broken states, (3) major usability and hierarchy, (4) Reflex tells and polish. Each item: location, problem in one line, fix in one line, and whether it was verified by rendering or inferred from code.

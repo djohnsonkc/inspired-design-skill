@@ -91,10 +91,10 @@ Benchmark briefs and results are kept outside this repository.
 ## Layered workflow
 
 - **Main is a stack of accepted layers.** Everything pushed has passed a benchmark round, except documentation-only changes, which need an accuracy check.
-- **A candidate layer is one local commit on top of main.** Never push a candidate.
-- **Each round compares main against main plus the candidate.**
-- **Accepted:** push the layer; the next layer builds on it.
-- **Rejected:** drop it locally with `git reset --hard origin/main`, revise, and test again. Never revert on GitHub.
+- **Each candidate is a local branch named `candidate-<letter>`,** created from main. Never push a candidate branch.
+- **Each round compares main with the candidate branch,** each pinned to its commit.
+- **Accepted:** merge the candidate branch into main, push main, and delete the branch. The next candidate branches from the new main.
+- **Rejected:** delete the branch, then revise on a new candidate branch and test again. Never revert on GitHub.
 
 ## Packaging a release
 

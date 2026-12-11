@@ -86,9 +86,15 @@ Design quality is judged visually, so verify by building, not by reading.
 
 Benchmark briefs and results are kept outside this repository.
 
-Skill changes are committed locally and benchmarked from the local repo. Only accepted changes are pushed to main. Documentation-only changes can be pushed after an accuracy check.
-
 **Acceptance.** A candidate is accepted when it improves on the previous version without regressing anything. A clear gain in integrity, accessibility, portability or efficiency qualifies even when visual quality is unchanged. If it improves nothing, the change probably doesn't belong.
+
+## Layered workflow
+
+- **Main is a stack of accepted layers.** Everything pushed has passed a benchmark round, except documentation-only changes, which need an accuracy check.
+- **A candidate layer is one local commit on top of main.** Never push a candidate.
+- **Each round compares main against main plus the candidate.**
+- **Accepted:** push the layer; the next layer builds on it.
+- **Rejected:** drop it locally with `git reset --hard origin/main`, revise, and test again. Never revert on GitHub.
 
 ## Packaging a release
 

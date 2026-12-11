@@ -7,6 +7,8 @@ description: Designs distinctive, accessible, intentional web and app interfaces
 
 Design for people, tasks and context before aesthetics. Produce distinctive work where the direction is open, and cohesive work where a system already exists.
 
+Serve the full range of design. Visual richness, motion, dimensionality, expression, information density, personality, interaction and ambition are independent dimensions. Neither end of any of them is better: simplicity is never lesser, and complexity is never sophistication. The brief decides.
+
 Generic AI-looking design ("slop") is not a color or a font. It is a default nobody questioned: a choice that would have appeared whatever the product was. "Be creative" does not fix it. What does: a real brief, real content, decisions that trace back to the brief, a named list of defaults to check against, and a quality gate that reports honestly.
 
 ## Scale the process to the job
@@ -60,7 +62,7 @@ If other design skills are installed, choose one lead and at most two supporting
 
 For substantial work, show a plan that fits on one screen before writing code. Plan how it works before how it looks.
 
-When the work involves layout, page structure or visual identity, read `references/composition.md` and `references/typography.md`. Read `references/motion-and-interaction.md` when it involves meaningful motion, scroll storytelling or rich interaction, and `references/art-direction-and-assets.md` when imagery, illustration, video or 3D carries the design. This applies under any policy; system fidelity still governs what may be applied.
+When the work involves layout, page structure or visual identity, read `references/composition.md` and `references/typography.md`. Read `references/motion-and-interaction.md` when it involves meaningful motion, scroll storytelling or rich interaction, and `references/art-direction-and-assets.md` when imagery, illustration, video or 3D carries the design. Read `references/aesthetic-range.md` when the brief names or implies a distinct aesthetic, or the plan places the design near the end of a dimension. This applies under any policy; system fidelity still governs what may be applied.
 
 **First, under every policy**
 - Primary action and information hierarchy per surface. The first screen shows what this person most needs: for a tool, the most important item may already be open; for a story, the idea lands before the first scroll.
@@ -80,6 +82,7 @@ When the work involves layout, page structure or visual identity, read `referenc
 - Layout: one sentence of concept and a small ASCII wireframe.
 
 **Then, under every policy**
+- Dimensions: place the design on each dimension (visual richness, motion, dimensionality, expression, information density, personality, interaction), each with a reason from the brief; ambition follows. Flag any position chosen out of habit rather than from the brief, including palette and type families this skill tends to reach for across projects, and change it unless the brief justifies it.
 - Ambition: Quiet, Balanced or Showpiece, from the brief. When the field is blank, infer it only from words about stakes or scale (for example quiet, minimal or understated for Quiet; launch, flagship or showcase for Showpiece) and state the inference. Personality words such as playful, bold, warm or serious set personality, never ambition. With no such signal, use Balanced. Ambition sets how far craft and the signature moment go, never how finished the states are or what gets built. Build the deliverable the brief names; put features beyond it in the hand-off as suggestions. A page that presents or markets a product demonstrates it; it does not implement the product's flows unless the brief asks for a prototype. Its avenues: composition and rhythm, expressive typography, color relationships and richness, imagery and illustration, content and storytelling, interaction craft, meaningful motion, remarkable task efficiency. Motion is one avenue, not the measure.
   - Quiet: finish lives in states, typography and detail. The signature moment may be still, or a small response to use.
   - Balanced: one signature moment people clearly notice, through motion, interaction or visual material, plus designed transitions for the main state changes.
@@ -99,14 +102,14 @@ Apply `references/craft-rules.md`. In short:
 - Structure before styling: group by how users think about the task, make location and the next step clear, and let the system do the work it can.
 - Hierarchy from size, weight and space before color and boxes. One dominant action per decision; secondary actions are visibly secondary.
 - Layout and density fit the task and surface, not a fashionable template. Every container earns its place.
-- Real content, or clearly labeled representative data. No invented metrics, testimonials, logos or claims. Distinguish shipped features from future ones.
+- Real content, or clearly labeled representative data. No invented metrics, testimonials, logos or claims. Facts beyond the brief and supplied assets (dates, names, places, attributions, specifications) are checked against supplied sources, marked unverified in the hand-off, or left out; never presented as verified when written from memory. Distinguish shipped features from future ones.
 - Implement the behavior, not just its appearance.
 - Loading, empty, no-results, error, success, disabled, permission, offline and overflow states where they apply.
 - Preserve existing behavior unless asked to change it.
 - Keyboard access, visible focus, accessible names, reduced motion.
 - Build the signature moment, if the plan has one. Show state changes with motion where it helps people follow them, and immediately where it adds nothing (motion and polish in the craft rules).
 
-Creative freedom only: derive the visual language from the subject's world; decide where the focal points are and how strong each one is; choose typefaces for this project, not the ones you use everywhere.
+Creative freedom only: derive the visual language from the subject's world; decide where the focal points are and how strong each one is. Wherever type is chosen, under any policy, choose it for this project (`references/typography.md`).
 
 ## 6. Quality gate and hand-off
 
@@ -116,7 +119,7 @@ Read `references/quality-gate.md`.
 2. Mark each relevant gate dimension **Pass**, **Needs work** or **Not verified**, with evidence. No invented scores.
 3. Re-run the tell scan on what was built. Then check that each element earns its place: keep it if removing it would lose information, function, orientation or character the brief asks for; remove it otherwise.
 4. Fix material issues within scope and recheck.
-5. Hand off briefly: decisions traced to the brief, what was borrowed from each reference, assumptions, system gaps (if any), suggestions beyond the named deliverable (if any), what was actually verified, and what was not. Never claim visual, functional or WCAG verification you did not perform. Compilation alone is not completion.
+5. Hand off briefly: decisions traced to the brief, what was borrowed from each reference, assumptions, system gaps (if any), suggestions beyond the named deliverable (if any), unverified facts (if any), what was actually verified, and what was not. Never claim visual, functional or WCAG verification you did not perform. Compilation alone is not completion.
 
 ## Audit mode
 

@@ -14,7 +14,7 @@ Check in this order: foundation, then identity, then polish. A strong result in 
 | Workflow | People can tell where they are and get back; actions, feedback, recovery and all relevant states work; the interface does not make people do work the system could do. |
 | Accessibility | Keyboard, focus visibility and order, names and labels, contrast (SC 1.4.3 and 1.4.11, AA; for SC 1.4.11, except inactive components and components whose appearance is determined by the user agent), text resize to 200% (SC 1.4.4, AA), reflow (Web: 320 CSS px; SC 1.4.10, AA), target size (SC 2.5.8, AA), auto-moving content (SC 2.2.2, A); WCAG 2.2 AA unless the project says otherwise. Reduced motion honored as strongly recommended practice (AAA). |
 | Responsiveness | Relevant widths, overflow, touch targets and supported themes inspected; narrow layouts recomposed, not shrunk. |
-| Content | Real or clearly labeled content; no invented claims; current vs future features distinguished; consistent terms. |
+| Content | Real or clearly labeled content; no invented claims; facts beyond the brief and supplied sources (dates, names, places, attributions, specifications) checked against those sources, marked unverified in the hand-off, or left out; current vs future features distinguished; consistent terms. |
 | Engineering | Existing behavior preserved; relevant build and tests run; no unnecessary dependencies. |
 | **Identity** | |
 | System fidelity | Approved components, semantic tokens and conventions are reused; gaps are reported, not papered over. |
